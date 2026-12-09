@@ -1,0 +1,18 @@
+.Rproj.user/
+.Rhistory
+.RData
+.Ruserdata
+*.rar
+*.zip
+*.mp4
+.DS_Store
+
+# roteiros de apresentação e vídeos
+roteiro*
+*.mov
+*.mkv
+*.avi
+*.webm
+
+# deploy shinyapps.io
+rsconnect/
