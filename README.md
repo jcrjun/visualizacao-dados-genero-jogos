@@ -10,8 +10,6 @@
 
 Avaliações da disciplina **CE303 - Visualização de Dados Aplicada** (UFPR, 2º semestre de 2026), com um **relatório em uma folha A4** e um **dashboard interativo em Shiny**, ambos sobre a representação de gênero em 64 jogos bem avaliados e em 637 de seus personagens.
 
-![Relatório A4](parte1-relatorio-A4/saidas/AV1_pagina.png)
-
 **Docente:** Anderson Ara.
 
 ## Discente
@@ -28,6 +26,10 @@ Avaliações da disciplina **CE303 - Visualização de Dados Aplicada** (UFPR, 2
 **Gender Representation in Video Games** (BR33SA, Kaggle), com 64 jogos bem avaliados, lançados de 2012 a 2022, e 637 personagens, ligados pela chave `Game_Id`. A amostra não representa toda a indústria de jogos.
 
 - Link para o banco de dados: [Kaggle](https://www.kaggle.com/datasets/br33sa/gender-representation-in-video-games). (Acessado pela última vez em: 17/10/2026)
+
+## Prévia do relatório A4
+
+![Relatório A4](parte1-relatorio-A4/saidas/AV1_pagina.png)
 
 ## Como reproduzir
 
