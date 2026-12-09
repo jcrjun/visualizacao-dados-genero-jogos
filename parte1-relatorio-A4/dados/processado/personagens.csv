@@ -1,0 +1,638 @@
+Name,Gender,Game,Age,Age_range,Playable,Sexualization,Id,Species,Side,Relevance,Romantic_Interest,regiao,genero_jogo,genero,papel,faixa,alguma_sex
+Farah,Female,CODMW,27,Adult,1,0,CODMW_Farah,Human,P,PA,No,América do Norte,Ação/aventura,Mulher,Protagonista,Adulto,FALSE
+Protagonist,Custom,PSS,Teenager,Teenager,1,0,PSS_Protagonist,Human,P,PA,No,Japão,RPG,Customizável,Protagonista,Adolescente,FALSE
+Magnolia,Female,PSS,Elderly,Elderly,0,0,PSS_Magnolia,Human,P,SC,No,Japão,RPG,Mulher,Secundário,Idoso,FALSE
+Sonia,Female,PSS,26,Adult,0,0,PSS_Sonia,Human,P,SC,No,Japão,RPG,Mulher,Secundário,Adulto,FALSE
+Marnie,Female,PSS,Teenager,Teenager,0,0,PSS_Marnie,Human,B,MC,No,Japão,RPG,Mulher,Principal,Adolescente,FALSE
+Oleana,Female,PSS,Adult,Adult,0,0,PSS_Oleana,Human,A,SC,No,Japão,RPG,Mulher,Secundário,Adulto,FALSE
+Peach,Female,SMO,Adult,Adult,0,2,SMO_Peach,Human,P,MC,Yes,Japão,Ação/aventura,Mulher,Principal,Adulto,TRUE
+Zelda,Female,BOTW,17,Teenager,0,0,BOTW_Zelda,Human,P,DA,No,Japão,Ação/aventura,Mulher,Deuteragonista,Adolescente,FALSE
+Protagonist,Custom,PSM,11,Child,1,0,PSM_Protagonist,Human,P,PA,No,Japão,RPG,Customizável,Protagonista,Criança,FALSE
+Ciri,Female,TW3,21,Young adult,0,2,TW3_Ciri,Human,P,DA,No,Europa,RPG,Mulher,Deuteragonista,Jovem adulto,TRUE
+Clementine,Female,TWD,8,Child,0,0,TWD_Clementine,Human,P,DA,No,América do Norte,Outros,Mulher,Deuteragonista,Criança,FALSE
+Frisk,Non-binary,UT,Teenager,Teenager,1,0,UT_Frisk,Human,P,PA,No,América do Norte,RPG,Não-binário,Protagonista,Adolescente,FALSE
+Hunter,Custom,BB,Adult,Adult,1,0,BB_Hunter,Human,P,PA,No,Japão,RPG,Customizável,Protagonista,Adulto,FALSE
+Shield Knight,Female,SK,Adult,Adult,0,1,SK_Shield,Human,P,MC,Yes,América do Norte,Ação/aventura,Mulher,Principal,Adulto,TRUE
+Ellie,Female,TLOU,14,Child,0,0,TLOU_Ellie,Human,P,DA,No,América do Norte,Ação/aventura,Mulher,Deuteragonista,Criança,FALSE
+Elizabeth,Female,BSI,19,Young adult,0,0,BSI_Elizabeth,Human,P,DA,No,América do Norte,Ação/aventura,Mulher,Deuteragonista,Jovem adulto,FALSE
+Traveler,Non-binary,JRN,Unknown,Unknown,1,1,JRN_Traveler,Humanoid,P,PA,No,América do Norte,Outros,Não-binário,Protagonista,Desconhecida,TRUE
+Amanda,Female,GTAV,43,Middle-aged,0,3,GTAV_Amanda,Human,B,SC,Yes,Europa,Ação/aventura,Mulher,Secundário,Meia-idade,TRUE
+Tracy,Female,GTAV,22,Young adult,0,3,GTAV_Tracy,Human,B,SC,No,Europa,Ação/aventura,Mulher,Secundário,Jovem adulto,TRUE
+Abigail Roberts,Female,RDR2,22,Young adult,0,0,RDR2_Abigail,Human,P,MC,No,América do Norte,Ação/aventura,Mulher,Principal,Jovem adulto,FALSE
+Karen Jons,Female,RDR2,25,Adult,0,0,RDR2_Karen,Human,P,SC,No,América do Norte,Ação/aventura,Mulher,Secundário,Adulto,FALSE
+Mary-Beth Gaskill,Female,RDR2,22,Young adult,0,0,RDR2_Mary-Beth,Human,P,SC,No,América do Norte,Ação/aventura,Mulher,Secundário,Jovem adulto,FALSE
+Molly O'Shea,Female,RDR2,Young adult,Young adult,0,0,RDR2_Molly,Human,P,SC,No,América do Norte,Ação/aventura,Mulher,Secundário,Jovem adulto,FALSE
+Sadie Adler,Female,RDR2,Adult,Adult,0,0,RDR2_Sadie,Human,P,SC,No,América do Norte,Ação/aventura,Mulher,Secundário,Adulto,FALSE
+Susan Grimshaw,Female,RDR2,54,Middle-aged,0,0,RDR2_Susan,Human,P,SC,No,América do Norte,Ação/aventura,Mulher,Secundário,Meia-idade,FALSE
+Tilly Jackson,Female,RDR2,Young adult,Young adult,0,0,RDR2_Tilly,Human,P,SC,No,América do Norte,Ação/aventura,Mulher,Secundário,Jovem adulto,FALSE
+Tiara,Female,SMO,Unknown,Unknown,0,2,SMO_Tiara,Animated Object,P,SC,No,Japão,Ação/aventura,Mulher,Secundário,Desconhecida,TRUE
+Mipha,Female,BOTW,Young adult,Young adult,0,0,BOTW_Mipha,Humanoid,P,MC,No,Japão,Ação/aventura,Mulher,Principal,Jovem adulto,FALSE
+Urbosa,Female,BOTW,47,Middle-aged,0,1,BOTW_Urbosa,Human,P,MC,No,Japão,Ação/aventura,Mulher,Principal,Meia-idade,TRUE
+Impa,Female,BOTW,120,Elderly,0,0,BOTW_Impa,Human,P,SC,No,Japão,Ação/aventura,Mulher,Secundário,Idoso,FALSE
+Riju,Female,BOTW,12,Child,0,1,BOTW_Riju,Human,P,SC,No,Japão,Ação/aventura,Mulher,Secundário,Criança,TRUE
+Lillie,Female,PSM,11,Child,0,0,PSM_Lillie,Human,P,MC,No,Japão,RPG,Mulher,Principal,Criança,FALSE
+Lusamine,Female,PSM,41,Middle-aged,0,0,PSM_Lusamine,Human,A,MA,No,Japão,RPG,Mulher,Vilão,Meia-idade,FALSE
+Yennefer,Female,TW3,Adult,Adult,0,2,TW3_Yennefer,Human,P,MC,Yes,Europa,RPG,Mulher,Principal,Adulto,TRUE
+Triss,Female,TW3,Adult,Adult,0,2,TW3_Triss,Human,P,SC,Opt,Europa,RPG,Mulher,Secundário,Adulto,TRUE
+Keira Metz,Female,TW3,Adult,Adult,0,2,TW3_Keira,Human,P,SC,Opt,Europa,RPG,Mulher,Secundário,Adulto,TRUE
+Roach,Female,TW3,Unknown,Unknown,0,0,TW3_Roach,Animal,P,SK,No,Europa,RPG,Mulher,Sidekick,Desconhecida,FALSE
+Crones,Female,TW3,Unknown,Unknown,0,0,TW3_Crones,Humanoid,A,SC,No,Europa,RPG,Mulher,Secundário,Desconhecida,FALSE
+Maya,Female,BL2,Adult,Adult,1,0,BL2_Maya,Human,P,PA,No,América do Norte,Ação/aventura,Mulher,Protagonista,Adulto,FALSE
+Angel Guardian,Female,BL2,Adult,Adult,0,1,BL2_Angel,Human,B,MC,No,América do Norte,Ação/aventura,Mulher,Principal,Adulto,TRUE
+Lilith,Female,BL2,Adult,Adult,0,0,BL2_Lilith,Human,P,MC,No,América do Norte,Ação/aventura,Mulher,Principal,Adulto,FALSE
+Tannis,Female,BL2,Adult,Adult,0,0,BL2_Tannis,Human,P,SC,No,América do Norte,Ação/aventura,Mulher,Secundário,Adulto,FALSE
+Katja,Female,TWD,Middle-aged,Middle-aged,0,0,TWD_Katja,Human,P,SC,No,América do Norte,Outros,Mulher,Secundário,Meia-idade,FALSE
+Carley,Female,TWD,Adult,Adult,0,0,TWD_Carley,Human,P,SC,No,América do Norte,Outros,Mulher,Secundário,Adulto,FALSE
+Lilly,Female,TWD,Adult,Adult,0,0,TWD_Lilly,Human,B,MC,No,América do Norte,Outros,Mulher,Principal,Adulto,FALSE
+Brenda,Female,TWD,Adult,Adult,0,0,TWD_Brenda,Human,A,SC,No,América do Norte,Outros,Mulher,Secundário,Adulto,FALSE
+Jolene,Female,TWD,Adult,Adult,0,0,TWD_Jolene,Human,B,SC,No,América do Norte,Outros,Mulher,Secundário,Adulto,FALSE
+Molly,Female,TWD,Young adult,Young adult,0,0,TWD_Molly,Human,P,SC,No,América do Norte,Outros,Mulher,Secundário,Jovem adulto,FALSE
+Christa,Female,TWD,Adult,Adult,0,0,TWD_Christa,Human,P,SC,No,América do Norte,Outros,Mulher,Secundário,Adulto,FALSE
+Brie,Female,TWD,Adult,Adult,0,0,TWD_Brie,Human,P,SC,No,América do Norte,Outros,Mulher,Secundário,Adulto,FALSE
+Freya,Female,GOW,Adult,Adult,0,0,GOW_Freya,Human,P,MC,No,América do Norte,Ação/aventura,Mulher,Principal,Adulto,FALSE
+Elena,Female,UC4,Adult,Adult,0,0,UC4_Elena,Human,P,SC,Yes,América do Norte,Ação/aventura,Mulher,Secundário,Adulto,FALSE
+Nadine,Female,UC4,Adult,Adult,0,0,UC4_Nadine,Human,A,MC,No,América do Norte,Ação/aventura,Mulher,Principal,Adulto,FALSE
+Toriel,Female,UT,Adult,Adult,0,0,UT_Toriel,Humanoid,P,MC,No,América do Norte,RPG,Mulher,Principal,Adulto,FALSE
+Undyne,Female,UT,Adult,Adult,0,0,UT_Undyne,Humanoid,B,MC,No,América do Norte,RPG,Mulher,Principal,Adulto,FALSE
+Dr.Alphys,Female,UT,Adult,Adult,0,0,UT_Dr.Alphys,Humanoid,P,MC,No,América do Norte,RPG,Mulher,Principal,Adulto,FALSE
+Chara,Non-binary,UT,Adult,Adult,0,0,UT_Chara,Human,P,SC,No,América do Norte,RPG,Não-binário,Secundário,Adulto,FALSE
+Michael,Male,GTAV,48,Middle-aged,1,0,GTAV_Michael,Human,P,PA,No,Europa,Ação/aventura,Homem,Protagonista,Meia-idade,FALSE
+Trevor,Male,GTAV,46,Middle-aged,1,0,GTAV_Trevor,Human,P,PA,No,Europa,Ação/aventura,Homem,Protagonista,Meia-idade,FALSE
+Franklin,Male,GTAV,25,Adult,1,0,GTAV_Franklin,Human,P,PA,No,Europa,Ação/aventura,Homem,Protagonista,Adulto,FALSE
+Jimmy,Male,GTAV,20,Young adult,0,0,GTAV_Jimmy,Human,P,SC,No,Europa,Ação/aventura,Homem,Secundário,Jovem adulto,FALSE
+Lamar,Male,GTAV,26,Adult,0,0,GTAV_Lamar,Human,P,MC,No,Europa,Ação/aventura,Homem,Principal,Adulto,FALSE
+Lester,Male,GTAV,Unknown,Unknown,0,0,GTAV_Lester,Human,P,SC,No,Europa,Ação/aventura,Homem,Secundário,Desconhecida,FALSE
+Devin,Male,GTAV,51,Middle-aged,0,0,GTAV_Devin,Human,A,MA,No,Europa,Ação/aventura,Homem,Vilão,Meia-idade,FALSE
+Steve,Male,GTAV,38,Adult,0,0,GTAV_Steve,Human,A,SC,No,Europa,Ação/aventura,Homem,Secundário,Adulto,FALSE
+Chop,Male,GTAV,Unknown,Unknown,0,0,GTAV_Chop,Animal,P,SK,No,Europa,Ação/aventura,Homem,Sidekick,Desconhecida,FALSE
+Leon,Male,PSS,20,Young adult,0,0,PSS_Leon,Human,P,SC,No,Japão,RPG,Homem,Secundário,Jovem adulto,FALSE
+Hop,Male,PSS,Teenager,Teenager,0,0,PSS_Hop,Human,P,DA,No,Japão,RPG,Homem,Deuteragonista,Adolescente,FALSE
+Rose,Male,PSS,Adult,Adult,0,0,PSS_Rose,Human,A,MA,No,Japão,RPG,Homem,Vilão,Adulto,FALSE
+Bede,Male,PSS,Teenager,Teenager,0,0,PSS_Bede,Human,B,MC,No,Japão,RPG,Homem,Principal,Adolescente,FALSE
+Alex Echo,Male,CODMW,Adult,Adult,1,0,CODMW_Alex,Human,P,PA,No,América do Norte,Ação/aventura,Homem,Protagonista,Adulto,FALSE
+Hadir Karim,Male,CODMW,Adult,Adult,0,0,CODMW_Hadir,Human,B,MC,No,América do Norte,Ação/aventura,Homem,Principal,Adulto,FALSE
+Kyle Garrick,Male,CODMW,Adult,Adult,1,0,CODMW_Kyle,Human,P,PA,No,América do Norte,Ação/aventura,Homem,Protagonista,Adulto,FALSE
+Price John,Male,CODMW,Adult,Adult,0,0,CODMW_Price,Human,P,MC,No,América do Norte,Ação/aventura,Homem,Principal,Adulto,FALSE
+Barkov Roman,Male,CODMW,Adult,Adult,0,0,CODMW_Barkov,Human,A,MA,No,América do Norte,Ação/aventura,Homem,Vilão,Adulto,FALSE
+Arthur Morgan,Male,RDR2,36,Adult,1,0,RDR2_Arthur,Human,P,PA,No,América do Norte,Ação/aventura,Homem,Protagonista,Adulto,FALSE
+John Marston,Male,RDR2,26,Adult,0,0,RDR2_John,Human,P,MC,No,América do Norte,Ação/aventura,Homem,Principal,Adulto,FALSE
+Bill Williamson,Male,RDR2,33,Adult,0,0,RDR2_Bill,Human,P,MC,No,América do Norte,Ação/aventura,Homem,Principal,Adulto,FALSE
+Charles Smith,Male,RDR2,27,Adult,0,0,RDR2_Charles,Human,P,MC,No,América do Norte,Ação/aventura,Homem,Principal,Adulto,FALSE
+Hosea Matthews,Male,RDR2,55,Middle-aged,0,0,RDR2_Hosea,Human,P,MC,No,América do Norte,Ação/aventura,Homem,Principal,Meia-idade,FALSE
+Jack Marston,Male,RDR2,4,Infant,0,0,RDR2_Jack,Human,P,SC,No,América do Norte,Ação/aventura,Homem,Secundário,Bebê,FALSE
+Javier Escuella,Male,RDR2,42,Middle-aged,0,0,RDR2_Javier,Human,P,SC,No,América do Norte,Ação/aventura,Homem,Secundário,Meia-idade,FALSE
+Josiah Trelawney,Male,RDR2,Adult,Adult,0,0,RDR2_Josiah,Human,P,SC,No,América do Norte,Ação/aventura,Homem,Secundário,Adulto,FALSE
+Kieran Duffy,Male,RDR2,37,Adult,0,0,RDR2_Kieran,Human,P,SC,No,América do Norte,Ação/aventura,Homem,Secundário,Adulto,FALSE
+Lenny Summers,Male,RDR2,19,Young adult,0,0,RDR2_Lenny,Human,P,SC,No,América do Norte,Ação/aventura,Homem,Secundário,Jovem adulto,FALSE
+Leopold Strauss,Male,RDR2,53,Middle-aged,0,0,RDR2_Leopold,Human,P,SC,No,América do Norte,Ação/aventura,Homem,Secundário,Meia-idade,FALSE
+Micah Bell,Male,RDR2,39,Adult,0,0,RDR2_Micah,Human,B,MC,No,América do Norte,Ação/aventura,Homem,Principal,Adulto,FALSE
+Mr.Pearson,Male,RDR2,Middle-aged,Middle-aged,0,0,RDR2_Mr.Pearson,Human,P,SC,No,América do Norte,Ação/aventura,Homem,Secundário,Meia-idade,FALSE
+Swanson Reverend,Male,RDR2,46,Middle-aged,0,0,RDR2_Swanson,Human,P,SC,No,América do Norte,Ação/aventura,Homem,Secundário,Meia-idade,FALSE
+Sean McGuire,Male,RDR2,Young adult,Young adult,0,0,RDR2_Sean,Human,P,SC,No,América do Norte,Ação/aventura,Homem,Secundário,Jovem adulto,FALSE
+Uncle,Male,RDR2,61,Middle-aged,0,0,RDR2_Uncle,Human,P,SC,No,América do Norte,Ação/aventura,Homem,Secundário,Meia-idade,FALSE
+Cornwall,Male,RDR2,Middle-aged,Middle-aged,0,0,RDR2_Cornwall,Human,A,MA,No,América do Norte,Ação/aventura,Homem,Vilão,Meia-idade,FALSE
+Mario,Male,SMO,Adult,Adult,1,0,SMO_Mario,Human,P,PA,No,Japão,Ação/aventura,Homem,Protagonista,Adulto,FALSE
+Cappy,Male,SMO,Unknown,Unknown,1,0,SMO_Cappy,Animated Object,P,SK,No,Japão,Ação/aventura,Homem,Sidekick,Desconhecida,FALSE
+Bowser,Male,SMO,Unknown,Unknown,0,0,SMO_Bowser,Humanoid,A,MA,No,Japão,Ação/aventura,Homem,Vilão,Desconhecida,FALSE
+Link,Male,BOTW,17,Teenager,1,0,BOTW_Link,Human,P,PA,No,Japão,Ação/aventura,Homem,Protagonista,Adolescente,FALSE
+Daruk,Male,BOTW,50,Middle-aged,0,0,BOTW_Daruk,Humanoid,P,MC,No,Japão,Ação/aventura,Homem,Principal,Meia-idade,FALSE
+Revali,Male,BOTW,21,Young adult,0,0,BOTW_Revali,Humanoid,P,MC,No,Japão,Ação/aventura,Homem,Principal,Jovem adulto,FALSE
+Rhoam,Male,BOTW,Middle-aged,Middle-aged,0,0,BOTW_Rhoam,Human,P,MC,No,Japão,Ação/aventura,Homem,Principal,Meia-idade,FALSE
+Yunobo,Male,BOTW,Teenager,Teenager,0,0,BOTW_Yunobo,Humanoid,P,SC,No,Japão,Ação/aventura,Homem,Secundário,Adolescente,FALSE
+Sidon,Male,BOTW,Young adult,Young adult,0,0,BOTW_Sidon,Humanoid,P,SC,No,Japão,Ação/aventura,Homem,Secundário,Jovem adulto,FALSE
+Teba,Male,BOTW,Adult,Adult,0,0,BOTW_Teba,Humanoid,P,SC,No,Japão,Ação/aventura,Homem,Secundário,Adulto,FALSE
+Bludo,Male,BOTW,Adult,Adult,0,0,BOTW_Bludo,Humanoid,P,SC,No,Japão,Ação/aventura,Homem,Secundário,Adulto,FALSE
+Dorephan,Male,BOTW,Elderly,Elderly,0,0,BOTW_Dorephan,Humanoid,P,SC,No,Japão,Ação/aventura,Homem,Secundário,Idoso,FALSE
+Kaneli,Male,BOTW,Elderly,Elderly,0,0,BOTW_Kaneli,Humanoid,P,SC,No,Japão,Ação/aventura,Homem,Secundário,Idoso,FALSE
+Kohga,Male,BOTW,Adult,Adult,0,0,BOTW_Kohga,Humanoid,A,SC,No,Japão,Ação/aventura,Homem,Secundário,Adulto,FALSE
+DekuTree,Male,BOTW,Elderly,Elderly,0,0,BOTW_DekuTree,Animated Plant,P,SC,No,Japão,Ação/aventura,Homem,Secundário,Idoso,FALSE
+Ganon,Male,BOTW,Unknown,Unknown,0,0,BOTW_Ganon,Creature,A,MA,No,Japão,Ação/aventura,Homem,Vilão,Desconhecida,FALSE
+Hau,Male,PSM,11,Child,0,0,PSM_Hau,Human,P,MC,No,Japão,RPG,Homem,Principal,Criança,FALSE
+Professor Kukui,Male,PSM,Adult,Adult,0,0,PSM_Professor,Human,P,SC,No,Japão,RPG,Homem,Secundário,Adulto,FALSE
+Guzma,Male,PSM,Adult,Adult,0,0,PSM_Guzma,Human,A,MC,No,Japão,RPG,Homem,Principal,Adulto,FALSE
+Gladion,Male,PSM,Teenager,Teenager,0,0,PSM_Gladion,Human,A,SC,No,Japão,RPG,Homem,Secundário,Adolescente,FALSE
+Geralt,Male,TW3,Adult,Adult,1,2,TW3_Geralt,Human,P,PA,No,Europa,RPG,Homem,Protagonista,Adulto,TRUE
+Emhyr,Male,TW3,Adult,Adult,0,0,TW3_Emhyr,Human,A,SC,No,Europa,RPG,Homem,Secundário,Adulto,FALSE
+Dandelion,Male,TW3,Adult,Adult,0,0,TW3_Dandelion,Human,P,SC,No,Europa,RPG,Homem,Secundário,Adulto,FALSE
+Avallac'h,Male,TW3,Adult,Adult,0,0,TW3_Avallac'h,Human,B,MC,No,Europa,RPG,Homem,Principal,Adulto,FALSE
+Sigismund Dijkstra,Male,TW3,Adult,Adult,0,0,TW3_Sigismund,Human,B,SC,No,Europa,RPG,Homem,Secundário,Adulto,FALSE
+Baron Bloody,Male,TW3,Adult,Adult,0,0,TW3_Baron,Human,B,SC,No,Europa,RPG,Homem,Secundário,Adulto,FALSE
+Eredin,Male,TW3,Unknown,Unknown,0,0,TW3_Eredin,Human,A,MA,No,Europa,RPG,Homem,Vilão,Desconhecida,FALSE
+Vesemir,Male,TW3,Adult,Adult,0,0,TW3_Vesemir,Human,B,SC,No,Europa,RPG,Homem,Secundário,Adulto,FALSE
+Zoltan,Male,TW3,Adult,Adult,0,0,TW3_Zoltan,Human,P,SC,No,Europa,RPG,Homem,Secundário,Adulto,FALSE
+Regis,Male,TW3,Adult,Adult,0,0,TW3_Regis,Human,P,SC,No,Europa,RPG,Homem,Secundário,Adulto,FALSE
+Lambert,Male,TW3,Adult,Adult,0,0,TW3_Lambert,Human,P,SC,No,Europa,RPG,Homem,Secundário,Adulto,FALSE
+Whoreson Junior,Male,TW3,Adult,Adult,0,0,TW3_Whoreson,Human,A,SC,No,Europa,RPG,Homem,Secundário,Adulto,FALSE
+WildHunt,Male,TW3,Adult,Adult,0,0,TW3_WildHunt,Human,A,MA,No,Europa,RPG,Homem,Vilão,Adulto,FALSE
+Alex Mason,Male,CODBO2,Adult,Adult,1,0,CODBO2_Alex,Human,P,PA,No,América do Norte,Ação/aventura,Homem,Protagonista,Adulto,FALSE
+Raul Mendez,Male,CODBO2,Adult,Adult,0,0,CODBO2_Raul,Human,A,MA,No,América do Norte,Ação/aventura,Homem,Vilão,Adulto,FALSE
+Frank Woods,Male,CODBO2,Adult,Adult,0,0,CODBO2_Frank,Human,P,MC,No,América do Norte,Ação/aventura,Homem,Principal,Adulto,FALSE
+Jason Hudson,Male,CODBO2,Adult,Adult,0,0,CODBO2_Jason,Human,P,MC,No,América do Norte,Ação/aventura,Homem,Principal,Adulto,FALSE
+Thomas Briggs,Male,CODBO2,Middle-aged,Middle-aged,0,0,CODBO2_Thomas,Human,P,SC,No,América do Norte,Ação/aventura,Homem,Secundário,Meia-idade,FALSE
+David Mason,Male,CODBO2,Adult,Adult,1,0,CODBO2_David,Human,P,PA,No,América do Norte,Ação/aventura,Homem,Protagonista,Adulto,FALSE
+Jonas Savimbi,Male,CODBO2,Adult,Adult,0,0,CODBO2_Jonas,Human,P,SC,No,América do Norte,Ação/aventura,Homem,Secundário,Adulto,FALSE
+Lev Kravchenko,Male,CODBO2,Adult,Adult,0,0,CODBO2_Lev,Human,A,SC,No,América do Norte,Ação/aventura,Homem,Secundário,Adulto,FALSE
+Mike Harper,Male,CODBO2,Adult,Adult,0,0,CODBO2_Mike,Human,P,SC,No,América do Norte,Ação/aventura,Homem,Secundário,Adulto,FALSE
+Viktor Reznov,Male,CODBO2,Adult,Adult,0,0,CODBO2_Viktor,Human,A,SC,No,América do Norte,Ação/aventura,Homem,Secundário,Adulto,FALSE
+Tian Zhao,Male,CODBO2,Adult,Adult,0,0,CODBO2_Tian,Human,P,SC,No,América do Norte,Ação/aventura,Homem,Secundário,Adulto,FALSE
+Farid,Male,CODBO2,Adult,Adult,0,0,CODBO2_Farid,Human,B,SC,No,América do Norte,Ação/aventura,Homem,Secundário,Adulto,FALSE
+Axton,Male,BL2,Adult,Adult,1,0,BL2_Axton,Human,P,PA,No,América do Norte,Ação/aventura,Homem,Protagonista,Adulto,FALSE
+Salvador,Male,BL2,36,Adult,1,0,BL2_Salvador,Human,P,PA,No,América do Norte,Ação/aventura,Homem,Protagonista,Adulto,FALSE
+Zer0,Male,BL2,Unknown,Unknown,1,0,BL2_Zer0,Humanoid,P,PA,No,América do Norte,Ação/aventura,Homem,Protagonista,Desconhecida,FALSE
+Roland,Male,BL2,Adult,Adult,0,0,BL2_Roland,Human,P,MC,No,América do Norte,Ação/aventura,Homem,Principal,Adulto,FALSE
+Brick,Male,BL2,Adult,Adult,0,0,BL2_Brick,Human,P,SC,No,América do Norte,Ação/aventura,Homem,Secundário,Adulto,FALSE
+Mordecai,Male,BL2,Adult,Adult,0,0,BL2_Mordecai,Human,P,SC,No,América do Norte,Ação/aventura,Homem,Secundário,Adulto,FALSE
+Handsome Jack,Male,BL2,Adult,Adult,0,0,BL2_Handsome,Human,A,MA,No,América do Norte,Ação/aventura,Homem,Vilão,Adulto,FALSE
+Wilhelm,Male,BL2,Adult,Adult,0,0,BL2_Wilhelm,Human,A,SC,No,América do Norte,Ação/aventura,Homem,Secundário,Adulto,FALSE
+Lee Everett,Male,TWD,Adult,Adult,1,0,TWD_Lee,Human,P,PA,No,América do Norte,Outros,Homem,Protagonista,Adulto,FALSE
+Hershel Greene,Male,TWD,49,Middle-aged,0,0,TWD_Hershel,Human,B,SC,No,América do Norte,Outros,Homem,Secundário,Meia-idade,FALSE
+Kenny,Male,TWD,Middle-aged,Middle-aged,0,0,TWD_Kenny,Human,P,MC,No,América do Norte,Outros,Homem,Principal,Meia-idade,FALSE
+Duck,Male,TWD,10,Child,0,0,TWD_Duck,Human,P,SC,No,América do Norte,Outros,Homem,Secundário,Criança,FALSE
+Glenn,Male,TWD,22,Young adult,0,0,TWD_Glenn,Human,P,SC,No,América do Norte,Outros,Homem,Secundário,Jovem adulto,FALSE
+Larry,Male,TWD,Elderly,Elderly,0,0,TWD_Larry,Human,B,SC,No,América do Norte,Outros,Homem,Secundário,Idoso,FALSE
+Mark,Male,TWD,Adult,Adult,0,0,TWD_Mark,Human,P,SC,No,América do Norte,Outros,Homem,Secundário,Adulto,FALSE
+Ben,Male,TWD,18,Young adult,0,0,TWD_Ben,Human,P,MC,No,América do Norte,Outros,Homem,Principal,Jovem adulto,FALSE
+Andrew,Male,TWD,Adult,Adult,0,0,TWD_Andrew,Human,A,SC,No,América do Norte,Outros,Homem,Secundário,Adulto,FALSE
+Danny,Male,TWD,Adult,Adult,0,0,TWD_Danny,Human,A,SC,No,América do Norte,Outros,Homem,Secundário,Adulto,FALSE
+Chuck,Male,TWD,Middle-aged,Middle-aged,0,0,TWD_Chuck,Human,P,SC,No,América do Norte,Outros,Homem,Secundário,Meia-idade,FALSE
+Vernon,Male,TWD,Elderly,Elderly,0,0,TWD_Vernon,Human,P,SC,No,América do Norte,Outros,Homem,Secundário,Idoso,FALSE
+Omid,Male,TWD,Adult,Adult,0,0,TWD_Omid,Human,P,SC,No,América do Norte,Outros,Homem,Secundário,Adulto,FALSE
+Campman,Male,TWD,Adult,Adult,0,0,TWD_Campman,Human,A,MA,No,América do Norte,Outros,Homem,Vilão,Adulto,FALSE
+Kratos,Male,GOW,Adult,Adult,1,0,GOW_Kratos,Human,P,PA,No,América do Norte,Ação/aventura,Homem,Protagonista,Adulto,FALSE
+Atreus,Male,GOW,11,Child,0,0,GOW_Atreus,Human,P,DA,No,América do Norte,Ação/aventura,Homem,Deuteragonista,Criança,FALSE
+Baldur,Male,GOW,Adult,Adult,0,0,GOW_Baldur,Human,A,MA,No,América do Norte,Ação/aventura,Homem,Vilão,Adulto,FALSE
+Modi,Male,GOW,Adult,Adult,0,0,GOW_Modi,Human,A,SC,No,América do Norte,Ação/aventura,Homem,Secundário,Adulto,FALSE
+Magni,Male,GOW,Adult,Adult,0,0,GOW_Magni,Human,A,SC,No,América do Norte,Ação/aventura,Homem,Secundário,Adulto,FALSE
+Mimir,Male,GOW,Adult,Adult,0,0,GOW_Mimir,Humanoid,P,MC,No,América do Norte,Ação/aventura,Homem,Principal,Adulto,FALSE
+Nate,Male,UC4,38,Adult,1,0,UC4_Nate,Human,P,PA,No,América do Norte,Ação/aventura,Homem,Protagonista,Adulto,FALSE
+Sully,Male,UC4,65,Elderly,0,0,UC4_Sully,Human,P,MC,No,América do Norte,Ação/aventura,Homem,Principal,Idoso,FALSE
+Sam,Male,UC4,Adult,Adult,0,0,UC4_Sam,Human,P,SK,No,América do Norte,Ação/aventura,Homem,Sidekick,Adulto,FALSE
+Rafe Adler,Male,UC4,Adult,Adult,0,0,UC4_Rafe,Human,A,MA,No,América do Norte,Ação/aventura,Homem,Vilão,Adulto,FALSE
+Protagonist,Male,INS,Child,Child,1,0,INS_Protagonist,Human,P,PA,No,Europa,Ação/aventura,Homem,Protagonista,Criança,FALSE
+CEO,Male,INS,Adult,Adult,0,0,INS_CEO,Human,A,MA,No,Europa,Ação/aventura,Homem,Vilão,Adulto,FALSE
+Flowey,Male,UT,Unknown,Unknown,0,0,UT_Flowey,Animated Plant,B,MC,No,América do Norte,RPG,Homem,Principal,Desconhecida,FALSE
+Sans,Male,UT,Unknown,Unknown,0,0,UT_Sans,Humanoid,P,MC,No,América do Norte,RPG,Homem,Principal,Desconhecida,FALSE
+Papyrus,Male,UT,Adult,Adult,0,0,UT_Papyrus,Humanoid,P,MC,No,América do Norte,RPG,Homem,Principal,Adulto,FALSE
+Mettaton,Male,UT,Unknown,Unknown,0,0,UT_Mettaton,Humanoid,B,MC,No,América do Norte,RPG,Homem,Principal,Desconhecida,FALSE
+Asgore Dreemurr,Male,UT,Adult,Adult,0,0,UT_Asgore,Humanoid,A,MC,No,América do Norte,RPG,Homem,Principal,Adulto,FALSE
+Asriel,Male,UT,Child,Child,0,0,UT_Asriel,Humanoid,B,MC,No,América do Norte,RPG,Homem,Principal,Criança,FALSE
+Doll,Female,BB,Unknown,Unknown,0,0,BB_Doll,Humanoid,P,SC,No,Japão,RPG,Mulher,Secundário,Desconhecida,FALSE
+Gahrman,Male,BB,Elderly,Elderly,0,0,BB_Gahrman,Human,B,MC,No,Japão,RPG,Homem,Principal,Idoso,FALSE
+Gascoigne,Male,BB,Unknown,Unknown,0,0,BB_Gascoigne,Human,A,SC,No,Japão,RPG,Homem,Secundário,Desconhecida,FALSE
+Micolash,Male,BB,Unknown,Unknown,0,0,BB_Micolash,Human,A,MA,No,Japão,RPG,Homem,Vilão,Desconhecida,FALSE
+Shovel Knight,Male,SK,Adult,Adult,1,0,SK_Shovel,Human,P,PA,No,América do Norte,Ação/aventura,Homem,Protagonista,Adulto,FALSE
+Black Knight,Male,SK,Adult,Adult,0,0,SK_Black,Human,A,MC,No,América do Norte,Ação/aventura,Homem,Principal,Adulto,FALSE
+Enchantress,Female,SK,Adult,Adult,0,0,SK_Enchantress,Humanoid,A,MA,No,América do Norte,Ação/aventura,Mulher,Vilão,Adulto,FALSE
+King Knight,Male,SK,Adult,Adult,0,0,SK_King,Human,A,SC,No,América do Norte,Ação/aventura,Homem,Secundário,Adulto,FALSE
+Specter Knight,Male,SK,Adult,Adult,0,0,SK_Specter,Human,A,SC,No,América do Norte,Ação/aventura,Homem,Secundário,Adulto,FALSE
+Plague Knight,Male,SK,Adult,Adult,0,0,SK_Plague,Humanoid,A,SC,No,América do Norte,Ação/aventura,Homem,Secundário,Adulto,FALSE
+Treasure Knight,Male,SK,Adult,Adult,0,0,SK_Treasure,Human,A,SC,No,América do Norte,Ação/aventura,Homem,Secundário,Adulto,FALSE
+Mole Knight,Male,SK,Adult,Adult,0,0,SK_Mole,Human,A,SC,No,América do Norte,Ação/aventura,Homem,Secundário,Adulto,FALSE
+Tinked Knight,Male,SK,Adult,Adult,0,0,SK_Tinked,Human,A,SC,No,América do Norte,Ação/aventura,Homem,Secundário,Adulto,FALSE
+Polar Knight,Male,SK,Adult,Adult,0,0,SK_Polar,Human,A,SC,No,América do Norte,Ação/aventura,Homem,Secundário,Adulto,FALSE
+Propeller Knight,Male,SK,Adult,Adult,0,0,SK_Propeller,Human,A,SC,No,América do Norte,Ação/aventura,Homem,Secundário,Adulto,FALSE
+Inspector,Male,PP,Adult,Adult,1,0,PP_Inspector,Human,P,PA,No,América do Norte,Outros,Homem,Protagonista,Adulto,FALSE
+Jorji Costava,Male,PP,Adult,Adult,0,0,PP_Jorji,Human,B,MC,No,América do Norte,Outros,Homem,Principal,Adulto,FALSE
+Wife,Female,PP,Adult,Adult,0,1,PP_Wife,Human,P,SC,Yes,América do Norte,Outros,Mulher,Secundário,Adulto,TRUE
+Son,Male,PP,Child,Child,0,1,PP_Son,Human,P,SC,No,América do Norte,Outros,Homem,Secundário,Criança,TRUE
+Mother-in-law,Female,PP,Elderly,Elderly,0,1,PP_Mother-in-law,Human,P,SC,No,América do Norte,Outros,Mulher,Secundário,Idoso,TRUE
+Uncle,Male,PP,Elderly,Elderly,0,1,PP_Uncle,Human,P,SC,No,América do Norte,Outros,Homem,Secundário,Idoso,TRUE
+Joel,Male,TLOU,52,Middle-aged,1,0,TLOU_Joel,Human,P,PA,No,América do Norte,Ação/aventura,Homem,Protagonista,Meia-idade,FALSE
+Tess,Female,TLOU,Adult,Adult,0,0,TLOU_Tess,Human,P,SC,No,América do Norte,Ação/aventura,Mulher,Secundário,Adulto,FALSE
+Marlene,Female,TLOU,Adult,Adult,0,0,TLOU_Marlene,Human,A,MC,No,América do Norte,Ação/aventura,Mulher,Principal,Adulto,FALSE
+Tommy,Male,TLOU,45,Middle-aged,0,0,TLOU_Tommy,Human,P,SC,No,América do Norte,Ação/aventura,Homem,Secundário,Meia-idade,FALSE
+Bill,Male,TLOU,Middle-aged,Middle-aged,0,0,TLOU_Bill,Human,P,SC,No,América do Norte,Ação/aventura,Homem,Secundário,Meia-idade,FALSE
+Henry,Male,TLOU,25,Adult,0,0,TLOU_Henry,Human,P,SC,No,América do Norte,Ação/aventura,Homem,Secundário,Adulto,FALSE
+Sam,Male,TLOU,13,Child,0,0,TLOU_Sam,Human,P,SC,No,América do Norte,Ação/aventura,Homem,Secundário,Criança,FALSE
+David,Male,TLOU,Adult,Adult,0,0,TLOU_David,Human,A,SC,No,América do Norte,Ação/aventura,Homem,Secundário,Adulto,FALSE
+Booker,Male,BSI,38,Adult,1,0,BSI_Booker,Human,P,PA,No,América do Norte,Ação/aventura,Homem,Protagonista,Adulto,FALSE
+Songbird,Non-binary,BSI,Unknown,Unknown,0,0,BSI_Songbird,Robot,B,MC,No,América do Norte,Ação/aventura,Não-binário,Principal,Desconhecida,FALSE
+Comstock,Male,BSI,38,Adult,0,0,BSI_Comstock,Human,A,MA,No,América do Norte,Ação/aventura,Homem,Vilão,Adulto,FALSE
+Robert Lutece,Male,BSI,Adult,Adult,0,0,BSI_Robert,Human,B,MC,No,América do Norte,Ação/aventura,Homem,Principal,Adulto,FALSE
+Rosalind Lutece,Female,BSI,Adult,Adult,0,0,BSI_Rosalind,Human,B,MC,No,América do Norte,Ação/aventura,Mulher,Principal,Adulto,FALSE
+Daisy Fitzroy,Female,BSI,Adult,Adult,0,0,BSI_Daisy,Human,B,SC,No,América do Norte,Ação/aventura,Mulher,Secundário,Adulto,FALSE
+Jacket,Male,HLM,Adult,Adult,1,0,HLM_Jacket,Human,B,PA,No,Europa,Ação/aventura,Homem,Protagonista,Adulto,FALSE
+Biker,Male,HLM,Adult,Adult,1,0,HLM_Biker,Human,B,PA,No,Europa,Ação/aventura,Homem,Protagonista,Adulto,FALSE
+Girlfriend,Female,HLM,Adult,Adult,0,2,HLM_Girlfriend,Human,P,SC,Yes,Europa,Ação/aventura,Mulher,Secundário,Adulto,TRUE
+Richard,Male,HLM,Adult,Adult,0,0,HLM_Richard,Human,B,SC,No,Europa,Ação/aventura,Homem,Secundário,Adulto,FALSE
+Rasmus,Male,HLM,Adult,Adult,0,0,HLM_Rasmus,Human,B,SC,No,Europa,Ação/aventura,Homem,Secundário,Adulto,FALSE
+DonJuan,Female,HLM,Adult,Adult,0,0,HLM_DonJuan,Human,B,SC,No,Europa,Ação/aventura,Mulher,Secundário,Adulto,FALSE
+Beard,Male,HLM,Adult,Adult,0,0,HLM_Beard,Human,P,MC,No,Europa,Ação/aventura,Homem,Principal,Adulto,FALSE
+Dennis Janitor,Male,HLM,Adult,Adult,0,0,HLM_Dennis,Human,A,SC,No,Europa,Ação/aventura,Homem,Secundário,Adulto,FALSE
+Jonatan Janitor,Male,HLM,Adult,Adult,0,0,HLM_Jonatan,Human,A,SC,No,Europa,Ação/aventura,Homem,Secundário,Adulto,FALSE
+Richter,Male,HLM,Adult,Adult,0,0,HLM_Richter,Human,A,SC,No,Europa,Ação/aventura,Homem,Secundário,Adulto,FALSE
+Ancestor,Non-binary,JRN,Unknown,Unknown,0,0,JRN_Ancestor,Humanoid,P,SC,No,América do Norte,Outros,Não-binário,Secundário,Desconhecida,FALSE
+Companions,Non-binary,JRN,Unknown,Unknown,0,0,JRN_Companions,Humanoid,P,SC,No,América do Norte,Outros,Não-binário,Secundário,Desconhecida,FALSE
+War Machines,Non-binary,JRN,Unknown,Unknown,0,0,JRN_War,Robot,A,MA,No,América do Norte,Outros,Não-binário,Vilão,Desconhecida,FALSE
+Jason Brody,Male,FC3,25,Adult,1,0,FC3_Jason,Human,P,PA,No,América do Norte,Ação/aventura,Homem,Protagonista,Adulto,FALSE
+Vaas Montenegro,Male,FC3,28,Adult,0,0,FC3_Vaas,Human,P,MA,No,América do Norte,Ação/aventura,Homem,Vilão,Adulto,FALSE
+Grant,Male,FC3,30,Adult,0,0,FC3_Grant,Human,P,SC,No,América do Norte,Ação/aventura,Homem,Secundário,Adulto,FALSE
+Dennis,Male,FC3,37,Adult,0,0,FC3_Dennis,Human,B,SC,No,América do Norte,Ação/aventura,Homem,Secundário,Adulto,FALSE
+Daisy Fitzroy,Female,FC3,26,Adult,0,0,FC3_Daisy,Human,P,SC,No,América do Norte,Ação/aventura,Mulher,Secundário,Adulto,FALSE
+Dr.Earnhardt,Male,FC3,66,Elderly,0,0,FC3_Dr.Earnhardt,Human,B,SC,No,América do Norte,Ação/aventura,Homem,Secundário,Idoso,FALSE
+Citra Taulgami,Female,FC3,29,Adult,0,3,FC3_Citra,Human,B,MC,Yes,América do Norte,Ação/aventura,Mulher,Principal,Adulto,TRUE
+Willis Huntley,Male,FC3,70,Elderly,0,0,FC3_Willis,Human,P,SC,No,América do Norte,Ação/aventura,Homem,Secundário,Idoso,FALSE
+Liza,Female,FC3,24,Young adult,0,1,FC3_Liza,Human,P,SC,Yes,América do Norte,Ação/aventura,Mulher,Secundário,Jovem adulto,TRUE
+Keith,Male,FC3,24,Young adult,0,0,FC3_Keith,Human,P,SC,No,América do Norte,Ação/aventura,Homem,Secundário,Jovem adulto,FALSE
+Oliver,Male,FC3,23,Young adult,0,0,FC3_Oliver,Human,P,SC,No,América do Norte,Ação/aventura,Homem,Secundário,Jovem adulto,FALSE
+Hoyt Volker,Male,FC3,48,Middle-aged,0,0,FC3_Hoyt,Human,A,MA,No,América do Norte,Ação/aventura,Homem,Vilão,Meia-idade,FALSE
+Sam Becker,Male,FC3,40,Middle-aged,0,0,FC3_Sam,Human,P,SC,No,América do Norte,Ação/aventura,Homem,Secundário,Meia-idade,FALSE
+Riley,Male,FC3,21,Young adult,0,0,FC3_Riley,Human,P,SC,No,América do Norte,Ação/aventura,Homem,Secundário,Jovem adulto,FALSE
+Joker,Male,PSN5,16,Teenager,1,0,PSN5_Joker,Human,P,PA,No,Japão,RPG,Homem,Protagonista,Adolescente,FALSE
+Igor,Male,PSN5,Unknown,Unknown,0,0,PSN5_Igor,Human,P,MC,No,Japão,RPG,Homem,Principal,Desconhecida,FALSE
+Ryuji Sakamoto,Male,PSN5,16,Teenager,1,0,PSN5_Ryuji,Human,P,DA,No,Japão,RPG,Homem,Deuteragonista,Adolescente,FALSE
+Kamoshida,Male,PSN5,Adult,Adult,0,0,PSN5_Kamoshida,Human,A,SC,No,Japão,RPG,Homem,Secundário,Adulto,FALSE
+Morgana,Female,PSN5,15,Teenager,1,0,PSN5_Morgana,Humanoid-Animal,P,SK,No,Japão,RPG,Mulher,Sidekick,Adolescente,FALSE
+Goro Akechi,Male,PSN5,18,Young adult,1,0,PSN5_Goro,Human,B,MC,No,Japão,RPG,Homem,Principal,Jovem adulto,FALSE
+Shido,Male,PSN5,53,Middle-aged,0,0,PSN5_Shido,Human,A,MA,No,Japão,RPG,Homem,Vilão,Meia-idade,FALSE
+Lavenza,Female,PSN5,Unknown,Unknown,0,0,PSN5_Lavenza,Human,B,SC,No,Japão,RPG,Mulher,Secundário,Desconhecida,FALSE
+Sojiro Sakura,Male,PSN5,Middle-aged,Middle-aged,0,0,PSN5_Sojiro,Human,P,SC,No,Japão,RPG,Homem,Secundário,Meia-idade,FALSE
+Ann Takamaki,Female,PSN5,16,Teenager,1,2,PSN5_Ann,Human,P,DA,Opt,Japão,RPG,Mulher,Deuteragonista,Adolescente,TRUE
+Shiho,Female,PSN5,Teenager,Teenager,0,1,PSN5_Shiho,Human,P,SC,No,Japão,RPG,Mulher,Secundário,Adolescente,TRUE
+Yusuke Kitagawa,Male,PSN5,16,Teenager,1,0,PSN5_Yusuke,Human,P,MC,No,Japão,RPG,Homem,Principal,Adolescente,FALSE
+Makoto Nijima,Female,PSN5,17,Teenager,1,0,PSN5_Makoto,Human,P,MC,Opt,Japão,RPG,Mulher,Principal,Adolescente,FALSE
+Sae Nijima,Female,PSN5,24,Young adult,0,0,PSN5_Sae,Human,B,MC,No,Japão,RPG,Mulher,Principal,Jovem adulto,FALSE
+Futaba Sakura,Female,PSN5,15,Teenager,0,0,PSN5_Futaba,Human,P,MC,Opt,Japão,RPG,Mulher,Principal,Adolescente,FALSE
+Haru Okumura,Female,PSN5,17,Teenager,1,0,PSN5_Haru,Human,P,MC,Opt,Japão,RPG,Mulher,Principal,Adolescente,FALSE
+Madarame,Male,PSN5,Middle-aged,Middle-aged,0,0,PSN5_Madarame,Human,A,SC,No,Japão,RPG,Homem,Secundário,Meia-idade,FALSE
+Kaneshiro,Male,PSN5,38,Adult,0,0,PSN5_Kaneshiro,Human,A,SC,No,Japão,RPG,Homem,Secundário,Adulto,FALSE
+Fox,Non-binary,TN,Unknown,Unknown,1,0,TN_Fox,Humanoid-Animal,P,PA,No,América do Norte,Ação/aventura,Não-binário,Protagonista,Desconhecida,FALSE
+Heir,Non-binary,TN,Unknown,Unknown,0,0,TN_Heir,Humanoid-Animal,A,MA,No,América do Norte,Ação/aventura,Não-binário,Vilão,Desconhecida,FALSE
+Tarnished,Custom,ER,Adult,Adult,1,0,ER_Tarnished,Human,P,PA,No,Japão,RPG,Customizável,Protagonista,Adulto,FALSE
+Melina,Female,ER,Adult,Adult,0,0,ER_Melina,Human,P,SK,No,Japão,RPG,Mulher,Sidekick,Adulto,FALSE
+Finger Reader Enia,Female,ER,Unknown,Unknown,0,0,ER_Finger,Humanoid,P,SC,No,Japão,RPG,Mulher,Secundário,Desconhecida,FALSE
+Queen Marika,Female,ER,Adult,Adult,0,0,ER_Queen,Human,A,MA,No,Japão,RPG,Mulher,Vilão,Adulto,FALSE
+Two Fingers,Non-binary,ER,Unknown,Unknown,0,0,ER_Two,Creature,P,SC,No,Japão,RPG,Não-binário,Secundário,Desconhecida,FALSE
+Morgott,Male,ER,Adult,Adult,0,0,ER_Morgott,Creature,A,SC,No,Japão,RPG,Homem,Secundário,Adulto,FALSE
+Maliketh,Male,ER,Adult,Adult,0,0,ER_Maliketh,Creature,A,SC,No,Japão,RPG,Homem,Secundário,Adulto,FALSE
+Radagon,Male,ER,Adult,Adult,0,0,ER_Radagon,Human,A,SC,No,Japão,RPG,Homem,Secundário,Adulto,FALSE
+Elden Beast,Non-binary,ER,Unknown,Unknown,0,0,ER_Elden,Creature,A,SC,No,Japão,RPG,Não-binário,Secundário,Desconhecida,FALSE
+Ranni the Witch,Female,ER,Adult,Adult,0,0,ER_Ranni,Humanoid,P,MC,Yes,Japão,RPG,Mulher,Principal,Adulto,FALSE
+Miriel,Male,ER,Adult,Adult,0,0,ER_Miriel,Animal,P,SC,No,Japão,RPG,Homem,Secundário,Adulto,FALSE
+Fia,Female,ER,Adult,Adult,0,0,ER_Fia,Humanoid,P,SC,No,Japão,RPG,Mulher,Secundário,Adulto,FALSE
+Radhan,Male,ER,Adult,Adult,0,0,ER_Radhan,Creature,A,SC,No,Japão,RPG,Homem,Secundário,Adulto,FALSE
+Rykard,Male,ER,Adult,Adult,0,0,ER_Rykard,Creature,A,SC,No,Japão,RPG,Homem,Secundário,Adulto,FALSE
+Blaidd,Male,ER,Adult,Adult,0,0,ER_Blaidd,Humanoid,P,SC,No,Japão,RPG,Homem,Secundário,Adulto,FALSE
+Malenia,Female,ER,Adult,Adult,0,0,ER_Malenia,Human,P,SC,No,Japão,RPG,Mulher,Secundário,Adulto,FALSE
+Godwyn,Male,ER,Adult,Adult,0,0,ER_Godwyn,Human,A,SC,No,Japão,RPG,Homem,Secundário,Adulto,FALSE
+Mohg,Male,ER,Adult,Adult,0,0,ER_Mohg,Creature,A,SC,No,Japão,RPG,Homem,Secundário,Adulto,FALSE
+Miquella,Male,ER,Adult,Adult,0,0,ER_Miquella,Human,A,SC,No,Japão,RPG,Homem,Secundário,Adulto,FALSE
+Stanley,Male,TSPUD,Adult,Adult,1,0,TSPUD_Stanley,Human,P,PA,No,Europa,Outros,Homem,Protagonista,Adulto,FALSE
+Narrator,Male,TSPUD,Unknown,Unknown,0,0,TSPUD_Narrator,Unknown,A,MA,No,Europa,Outros,Homem,Vilão,Desconhecida,FALSE
+White,Male,NW,Adult,Adult,1,0,NW_White,Human,P,PA,No,América do Norte,Ação/aventura,Homem,Protagonista,Adulto,FALSE
+Mikey,Male,NW,Unknown,Unknown,0,0,NW_Mikey,Humanoid-Animal,P,MC,No,América do Norte,Ação/aventura,Homem,Principal,Desconhecida,FALSE
+Green,Male,NW,Adult,Adult,0,0,NW_Green,Human,A,MA,No,América do Norte,Ação/aventura,Homem,Vilão,Adulto,FALSE
+Believers,Non-binary,NW,Unknown,Unknown,0,0,NW_Believers,Human,A,MC,No,América do Norte,Ação/aventura,Não-binário,Principal,Desconhecida,FALSE
+Red,Female,NW,Adult,Adult,0,1,NW_Red,Human,P,MC,Yes,América do Norte,Ação/aventura,Mulher,Principal,Adulto,TRUE
+Violet,Female,NW,Adult,Adult,0,2,NW_Violet,Human,B,MC,No,América do Norte,Ação/aventura,Mulher,Principal,Adulto,TRUE
+Yellow,Male,NW,Adult,Adult,0,0,NW_Yellow,Human,P,MC,No,América do Norte,Ação/aventura,Homem,Principal,Adulto,FALSE
+Raz,Male,NW,Unknown,Unknown,0,0,NW_Raz,Humanoid-Animal,P,SC,No,América do Norte,Ação/aventura,Homem,Secundário,Desconhecida,FALSE
+Gabby,Female,NW,Unknown,Unknown,0,0,NW_Gabby,Humanoid-Animal,P,SC,No,América do Norte,Ação/aventura,Mulher,Secundário,Desconhecida,FALSE
+Cuphead,Male,CH,Unknown,Unknown,1,0,CH_Cuphead,Animated Object,P,PA,No,América do Norte,Ação/aventura,Homem,Protagonista,Desconhecida,FALSE
+Mugman,Male,CH,Unknown,Unknown,1,0,CH_Mugman,Animated Object,P,PA,No,América do Norte,Ação/aventura,Homem,Protagonista,Desconhecida,FALSE
+Elder Kettle,Male,CH,Unknown,Unknown,0,0,CH_Elder,Animated Object,P,SC,No,América do Norte,Ação/aventura,Homem,Secundário,Desconhecida,FALSE
+Devil,Male,CH,Unknown,Unknown,0,0,CH_Devil,Humanoid,A,MA,No,América do Norte,Ação/aventura,Homem,Vilão,Desconhecida,FALSE
+King Dice,Male,CH,Unknown,Unknown,0,0,CH_King,Animated Object,A,SC,No,América do Norte,Ação/aventura,Homem,Secundário,Desconhecida,FALSE
+Porkrind,Male,CH,Unknown,Unknown,0,0,CH_Porkrind,Humanoid-Animal,P,SC,No,América do Norte,Ação/aventura,Homem,Secundário,Desconhecida,FALSE
+Chalice the Legendary,Female,CH,Unknown,Unknown,0,1,CH_Chalice,Animated Object,P,SC,No,América do Norte,Ação/aventura,Mulher,Secundário,Desconhecida,TRUE
+Colt Vahn,Male,DL,Adult,Adult,1,0,DL_Colt,Human,P,PA,No,Europa,Ação/aventura,Homem,Protagonista,Adulto,FALSE
+Juliana,Female,DL,Adult,Adult,0,0,DL_Juliana,Human,B,MA,No,Europa,Ação/aventura,Mulher,Vilão,Adulto,FALSE
+Fia,Female,DL,Adult,Adult,0,0,DL_Fia,Human,A,MC,No,Europa,Ação/aventura,Mulher,Principal,Adulto,FALSE
+Egor,Male,DL,Adult,Adult,0,0,DL_Egor,Human,A,MC,No,Europa,Ação/aventura,Homem,Principal,Adulto,FALSE
+Frank,Male,DL,Adult,Adult,0,0,DL_Frank,Human,A,MC,No,Europa,Ação/aventura,Homem,Principal,Adulto,FALSE
+Wenjie,Female,DL,Adult,Adult,0,0,DL_Wenjie,Human,A,MC,No,Europa,Ação/aventura,Mulher,Principal,Adulto,FALSE
+Charlie,Male,DL,Adult,Adult,0,0,DL_Charlie,Human,A,MC,No,Europa,Ação/aventura,Homem,Principal,Adulto,FALSE
+Harriet,Female,DL,Adult,Adult,0,0,DL_Harriet,Human,A,MC,No,Europa,Ação/aventura,Mulher,Principal,Adulto,FALSE
+Aleksis,Male,DL,Adult,Adult,0,0,DL_Aleksis,Human,A,MC,No,Europa,Ação/aventura,Homem,Principal,Adulto,FALSE
+2B,Female,NRA,Young adult,Young adult,1,1,NRA_2B,Android-Robot,P,PA,No,Japão,RPG,Mulher,Protagonista,Jovem adulto,TRUE
+9S,Male,NRA,Young adult,Young adult,1,0,NRA_9S,Android-Robot,P,DA,No,Japão,RPG,Homem,Deuteragonista,Jovem adulto,FALSE
+A2,Female,NRA,Young adult,Young adult,1,1,NRA_A2,Android-Robot,B,DA,No,Japão,RPG,Mulher,Deuteragonista,Jovem adulto,TRUE
+Pods,Non-binary,NRA,Unknown,Unknown,0,0,NRA_Pods,Robot,P,SK,No,Japão,RPG,Não-binário,Sidekick,Desconhecida,FALSE
+Adam,Male,NRA,Adult,Adult,0,0,NRA_Adam,Android-Robot,A,MC,No,Japão,RPG,Homem,Principal,Adulto,FALSE
+Eve,Male,NRA,Adult,Adult,0,1,NRA_Eve,Android-Robot,A,MC,No,Japão,RPG,Homem,Principal,Adulto,TRUE
+Red Girls,Female,NRA,Teenager,Teenager,0,0,NRA_Red,Android-Robot,A,MC,No,Japão,RPG,Mulher,Principal,Adolescente,FALSE
+Commander,Female,NRA,Adult,Adult,0,0,NRA_Commander,Android-Robot,P,MC,No,Japão,RPG,Mulher,Principal,Adulto,FALSE
+Anemone,Female,NRA,Adult,Adult,0,0,NRA_Anemone,Android-Robot,P,SC,No,Japão,RPG,Mulher,Secundário,Adulto,FALSE
+Pascal,Male,NRA,Unknown,Unknown,0,0,NRA_Pascal,Robot,P,SC,No,Japão,RPG,Homem,Secundário,Desconhecida,FALSE
+Devola,Female,NRA,Adult,Adult,0,0,NRA_Devola,Android-Robot,P,MC,No,Japão,RPG,Mulher,Principal,Adulto,FALSE
+Popola,Female,NRA,Adult,Adult,0,0,NRA_Popola,Android-Robot,P,MC,No,Japão,RPG,Mulher,Principal,Adulto,FALSE
+Emil,Male,NRA,Child,Child,0,0,NRA_Emil,Human,P,SC,No,Japão,RPG,Homem,Secundário,Criança,FALSE
+Cal,Male,IWATE,Teenager,Teenager,0,0,IWATE_Cal,Human,P,MC,Opt,América do Norte,RPG,Homem,Principal,Adolescente,FALSE
+Anemone,Female,IWATE,Teenager,Teenager,0,0,IWATE_Anemone,Human,P,MC,Opt,América do Norte,RPG,Mulher,Principal,Adolescente,FALSE
+Dys,Male,IWATE,Teenager,Teenager,0,0,IWATE_Dys,Human,P,MC,Opt,América do Norte,RPG,Homem,Principal,Adolescente,FALSE
+Marz,Female,IWATE,Teenager,Teenager,0,0,IWATE_Marz,Human,P,MC,Opt,América do Norte,RPG,Mulher,Principal,Adolescente,FALSE
+Rex,Male,IWATE,Teenager,Teenager,0,0,IWATE_Rex,Human,P,MC,Opt,América do Norte,RPG,Homem,Principal,Adolescente,FALSE
+Tangent,Female,IWATE,Teenager,Teenager,0,0,IWATE_Tangent,Human,P,MC,Opt,América do Norte,RPG,Mulher,Principal,Adolescente,FALSE
+Vace,Male,IWATE,Teenager,Teenager,0,0,IWATE_Vace,Human,P,MC,Opt,América do Norte,RPG,Homem,Principal,Adolescente,FALSE
+Nomi Nomi,Non-binary,IWATE,Teenager,Teenager,0,0,IWATE_Nomi,Human,P,MC,Opt,América do Norte,RPG,Não-binário,Principal,Adolescente,FALSE
+Sym,Male,IWATE,Teenager,Teenager,0,0,IWATE_Sym,Human,P,MC,Opt,América do Norte,RPG,Homem,Principal,Adolescente,FALSE
+Tammy,Female,IWATE,Teenager,Teenager,0,0,IWATE_Tammy,Human,P,MC,Opt,América do Norte,RPG,Mulher,Principal,Adolescente,FALSE
+Protagonist,Custom,IWATE,Teenager,Teenager,1,0,IWATE_Protagonist,Human,P,PA,No,América do Norte,RPG,Customizável,Protagonista,Adolescente,FALSE
+Flulu,Female,IWATE,Adult,Adult,0,0,IWATE_Flulu,Human,P,SC,No,América do Norte,RPG,Mulher,Secundário,Adulto,FALSE
+Geranium,Male,IWATE,Adult,Adult,0,0,IWATE_Geranium,Human,P,SC,No,América do Norte,RPG,Homem,Secundário,Adulto,FALSE
+Eudicot,Female,IWATE,Elderly,Elderly,0,0,IWATE_Eudicot,Human,P,SC,No,América do Norte,RPG,Mulher,Secundário,Idoso,FALSE
+Baculum,Male,IWATE,Adult,Adult,0,0,IWATE_Baculum,Human,P,SC,No,América do Norte,RPG,Homem,Secundário,Adulto,FALSE
+Instance,Female,IWATE,Middle-aged,Middle-aged,0,0,IWATE_Instance,Human,P,SC,No,América do Norte,RPG,Mulher,Secundário,Meia-idade,FALSE
+Hal,Male,IWATE,Middle-aged,Middle-aged,0,0,IWATE_Hal,Human,P,SC,No,América do Norte,RPG,Homem,Secundário,Meia-idade,FALSE
+Tonin,Male,IWATE,Middle-aged,Middle-aged,0,0,IWATE_Tonin,Human,P,SC,No,América do Norte,RPG,Homem,Secundário,Meia-idade,FALSE
+Utopia,Female,IWATE,Adult,Adult,0,0,IWATE_Utopia,Human,P,SC,No,América do Norte,RPG,Mulher,Secundário,Adulto,FALSE
+Rhett,Male,IWATE,Middle-aged,Middle-aged,0,0,IWATE_Rhett,Human,P,SC,No,América do Norte,RPG,Homem,Secundário,Meia-idade,FALSE
+Congruence,Female,IWATE,Middle-aged,Middle-aged,0,0,IWATE_Congruence,Robot,P,SC,No,América do Norte,RPG,Mulher,Secundário,Meia-idade,FALSE
+Seeq,Non-binary,IWATE,Middle-aged,Middle-aged,0,0,IWATE_Seeq,Human,P,SC,No,América do Norte,RPG,Não-binário,Secundário,Meia-idade,FALSE
+Kom,Male,IWATE,Adult,Adult,0,0,IWATE_Kom,Human,P,SC,No,América do Norte,RPG,Homem,Secundário,Adulto,FALSE
+Nougat,Female,IWATE,Child,Child,0,0,IWATE_Nougat,Human,P,SC,No,América do Norte,RPG,Mulher,Secundário,Criança,FALSE
+Tirah,Female,IWATE,Adult,Adult,0,0,IWATE_Tirah,Human,P,SC,No,América do Norte,RPG,Mulher,Secundário,Adulto,FALSE
+Al,Male,IWATE,Adult,Adult,0,0,IWATE_Al,Human,P,SC,No,América do Norte,RPG,Homem,Secundário,Adulto,FALSE
+Bernie,Male,IWATE,Adult,Adult,0,0,IWATE_Bernie,Human,P,SC,No,América do Norte,RPG,Homem,Secundário,Adulto,FALSE
+Marissa Marcel,Female,IMM,Adult,Adult,0,0,IMM_Marissa,Human,P,MC,No,Europa,Outros,Mulher,Principal,Adulto,FALSE
+One,Non-binary,IMM,Unknown,Unknown,0,0,IMM_One,Unknown,P,PA,No,Europa,Outros,Não-binário,Protagonista,Desconhecida,FALSE
+Other One,Non-binary,IMM,Unknown,Unknown,0,0,IMM_Other,Unknown,P,PA,No,Europa,Outros,Não-binário,Protagonista,Desconhecida,FALSE
+John Durick,Male,IMM,Adult,Adult,0,0,IMM_John,Human,P,MC,No,Europa,Outros,Homem,Principal,Adulto,FALSE
+Arthur Fischer,Male,IMM,Adult,Adult,0,0,IMM_Arthur,Human,P,SC,No,Europa,Outros,Homem,Secundário,Adulto,FALSE
+Carl Goodman,Male,IMM,Adult,Adult,0,0,IMM_Carl,Human,P,SC,No,Europa,Outros,Homem,Secundário,Adulto,FALSE
+Amy Archer,Female,IMM,Adult,Adult,0,0,IMM_Amy,Human,P,SC,No,Europa,Outros,Mulher,Secundário,Adulto,FALSE
+Harrier Du Bois,Male,DEL,44,Middle-aged,1,0,DEL_Harrier,Human,P,PA,No,Europa,RPG,Homem,Protagonista,Meia-idade,FALSE
+Kim Kitsuragi,Male,DEL,43,Middle-aged,0,0,DEL_Kim,Human,P,DA,No,Europa,RPG,Homem,Deuteragonista,Meia-idade,FALSE
+Alice DeMettrie,Female,DEL,Adult,Adult,0,0,DEL_Alice,Human,P,SC,No,Europa,RPG,Mulher,Secundário,Adulto,FALSE
+Zagreus,Male,HA,Adult,Adult,1,0,HA_Zagreus,Human,P,PA,No,América do Norte,RPG,Homem,Protagonista,Adulto,FALSE
+Hades,Male,HA,Adult,Adult,0,0,HA_Hades,Human,A,MA,No,América do Norte,RPG,Homem,Vilão,Adulto,FALSE
+Persephone,Female,HA,Adult,Adult,0,0,HA_Persephone,Human,P,MC,No,América do Norte,RPG,Mulher,Principal,Adulto,FALSE
+Nyx,Female,HA,Adult,Adult,0,0,HA_Nyx,Human,P,MC,No,América do Norte,RPG,Mulher,Principal,Adulto,FALSE
+Dionysus,Male,HA,Adult,Adult,0,0,HA_Dionysus,Human,P,MC,No,América do Norte,RPG,Homem,Principal,Adulto,FALSE
+Hermes,Male,HA,Adult,Adult,0,0,HA_Hermes,Human,P,MC,No,América do Norte,RPG,Homem,Principal,Adulto,FALSE
+Aphrodite,Female,HA,Adult,Adult,0,0,HA_Aphrodite,Human,P,MC,No,América do Norte,RPG,Mulher,Principal,Adulto,FALSE
+Thanatos,Male,HA,Adult,Adult,0,0,HA_Thanatos,Human,P,MC,No,América do Norte,RPG,Homem,Principal,Adulto,FALSE
+Megaera,Female,HA,Adult,Adult,0,0,HA_Megaera,Human,P,MC,No,América do Norte,RPG,Mulher,Principal,Adulto,FALSE
+Achilles,Male,HA,Adult,Adult,0,0,HA_Achilles,Human,P,MC,No,América do Norte,RPG,Homem,Principal,Adulto,FALSE
+Artemis,Female,HA,Adult,Adult,0,0,HA_Artemis,Human,P,MC,No,América do Norte,RPG,Mulher,Principal,Adulto,FALSE
+Poseidon,Male,HA,Adult,Adult,0,0,HA_Poseidon,Human,P,MC,No,América do Norte,RPG,Homem,Principal,Adulto,FALSE
+Zeus,Male,HA,Adult,Adult,0,0,HA_Zeus,Human,P,MC,No,América do Norte,RPG,Homem,Principal,Adulto,FALSE
+Demeter,Female,HA,Adult,Adult,0,0,HA_Demeter,Human,P,MC,No,América do Norte,RPG,Mulher,Principal,Adulto,FALSE
+Athena,Female,HA,Adult,Adult,0,0,HA_Athena,Human,P,MC,No,América do Norte,RPG,Mulher,Principal,Adulto,FALSE
+Ares,Male,HA,Adult,Adult,0,0,HA_Ares,Human,P,MC,No,América do Norte,RPG,Homem,Principal,Adulto,FALSE
+Pizza,Non-binary,CACW,Unknown,Unknown,1,0,CACW_Pizza,Humanoid-Animal,P,PA,No,América do Norte,Outros,Não-binário,Protagonista,Desconhecida,FALSE
+Chicory,Female,CACW,Unknown,Unknown,0,0,CACW_Chicory,Humanoid-Animal,P,MC,No,América do Norte,Outros,Mulher,Principal,Desconhecida,FALSE
+Blackberry,Female,CACW,Unknown,Unknown,0,0,CACW_Blackberry,Humanoid-Animal,P,MC,No,América do Norte,Outros,Mulher,Principal,Desconhecida,FALSE
+Cody,Male,ITT,Adult,Adult,1,0,ITT_Cody,Human,P,PA,Yes,Europa,Ação/aventura,Homem,Protagonista,Adulto,FALSE
+May,Female,ITT,Adult,Adult,1,0,ITT_May,Human,P,PA,Yes,Europa,Ação/aventura,Mulher,Protagonista,Adulto,FALSE
+Rose,Female,ITT,Child,Child,0,0,ITT_Rose,Human,P,MC,No,Europa,Ação/aventura,Mulher,Principal,Criança,FALSE
+Dr.Hakim,Male,ITT,Unknown,Unknown,0,0,ITT_Dr.Hakim,Animated Object,P,MC,No,Europa,Ação/aventura,Homem,Principal,Desconhecida,FALSE
+Ellie,Female,TLOU2,19,Young adult,1,0,TLOU2_Ellie,Human,B,PA,No,América do Norte,Ação/aventura,Mulher,Protagonista,Jovem adulto,FALSE
+Abby,Female,TLOU2,20,Young adult,1,0,TLOU2_Abby,Human,B,PA,No,América do Norte,Ação/aventura,Mulher,Protagonista,Jovem adulto,FALSE
+Joel,Male,TLOU2,57,Middle-aged,0,0,TLOU2_Joel,Human,B,MC,No,América do Norte,Ação/aventura,Homem,Principal,Meia-idade,FALSE
+Tommy,Male,TLOU2,Middle-aged,Middle-aged,0,0,TLOU2_Tommy,Human,B,MC,No,América do Norte,Ação/aventura,Homem,Principal,Meia-idade,FALSE
+Dina,Female,TLOU2,Young adult,Young adult,0,0,TLOU2_Dina,Human,B,MC,Yes,América do Norte,Ação/aventura,Mulher,Principal,Jovem adulto,FALSE
+Jesse,Male,TLOU2,Young adult,Young adult,0,0,TLOU2_Jesse,Human,B,MC,No,América do Norte,Ação/aventura,Homem,Principal,Jovem adulto,FALSE
+Lev,Male,TLOU2,13,Child,0,0,TLOU2_Lev,Human,B,SC,No,América do Norte,Ação/aventura,Homem,Secundário,Criança,FALSE
+Yara,Female,TLOU2,16,Teenager,0,0,TLOU2_Yara,Human,B,SC,No,América do Norte,Ação/aventura,Mulher,Secundário,Adolescente,FALSE
+Manny,Male,TLOU2,Adult,Adult,0,0,TLOU2_Manny,Human,B,SC,No,América do Norte,Ação/aventura,Homem,Secundário,Adulto,FALSE
+Owen,Male,TLOU2,23,Young adult,0,0,TLOU2_Owen,Human,B,SC,Yes,América do Norte,Ação/aventura,Homem,Secundário,Jovem adulto,FALSE
+Nora,Female,TLOU2,Young adult,Young adult,0,0,TLOU2_Nora,Human,B,SC,No,América do Norte,Ação/aventura,Mulher,Secundário,Jovem adulto,FALSE
+Alyx,Female,HLA,19,Young adult,1,0,HLA_Alyx,Human,P,PA,No,América do Norte,Ação/aventura,Mulher,Protagonista,Jovem adulto,FALSE
+Eli Vance,Male,HLA,Middle-aged,Middle-aged,0,0,HLA_Eli,Human,P,MC,No,América do Norte,Ação/aventura,Homem,Principal,Meia-idade,FALSE
+Russell,Male,HLA,Middle-aged,Middle-aged,0,0,HLA_Russell,Human,P,SK,No,América do Norte,Ação/aventura,Homem,Sidekick,Meia-idade,FALSE
+Gary,Male,HLA,Unknown,Unknown,0,0,HLA_Gary,Humanoid,P,MC,No,América do Norte,Ação/aventura,Homem,Principal,Desconhecida,FALSE
+G-Man,Male,HLA,Middle-aged,Middle-aged,0,0,HLA_G-Man,Human,P,MA,No,América do Norte,Ação/aventura,Homem,Vilão,Meia-idade,FALSE
+Ku,Female,OAWW,Unknown,Unknown,0,0,OAWW_Ku,Animal,P,MC,No,Europa,Ação/aventura,Mulher,Principal,Desconhecida,FALSE
+Naru,Female,OAWW,Unknown,Unknown,0,0,OAWW_Naru,Creature,P,SC,No,Europa,Ação/aventura,Mulher,Secundário,Desconhecida,FALSE
+Ori,Non-binary,OAWW,Unknown,Unknown,1,0,OAWW_Ori,Creature,P,PA,No,Europa,Ação/aventura,Não-binário,Protagonista,Desconhecida,FALSE
+Gumo,Male,OAWW,Unknown,Unknown,0,0,OAWW_Gumo,Creature,P,SC,No,Europa,Ação/aventura,Homem,Secundário,Desconhecida,FALSE
+Kwolok,Male,OAWW,Unknown,Unknown,0,0,OAWW_Kwolok,Creature,P,MC,No,Europa,Ação/aventura,Homem,Principal,Desconhecida,FALSE
+Sein,Non-binary,OAWW,Unknown,Unknown,0,0,OAWW_Sein,Animated Object,P,SK,No,Europa,Ação/aventura,Não-binário,Sidekick,Desconhecida,FALSE
+Baur,Male,OAWW,Unknown,Unknown,0,0,OAWW_Baur,Animal,P,SC,No,Europa,Ação/aventura,Homem,Secundário,Desconhecida,FALSE
+Shriek,Female,OAWW,Unknown,Unknown,0,0,OAWW_Shriek,Creature,A,MA,No,Europa,Ação/aventura,Mulher,Vilão,Desconhecida,FALSE
+Hero,Male,DQXI,16,Teenager,1,0,DQXI_Hero,Human,P,PA,No,Japão,RPG,Homem,Protagonista,Adolescente,FALSE
+Rab,Male,DQXI,70,Elderly,1,0,DQXI_Rab,Human,P,MC,Opt,Japão,RPG,Homem,Principal,Idoso,FALSE
+Serena,Female,DQXI,16,Teenager,1,0,DQXI_Serena,Human,P,MC,Opt,Japão,RPG,Mulher,Principal,Adolescente,FALSE
+Jade,Female,DQXI,21,Young adult,1,2,DQXI_Jade,Human,P,MC,Opt,Japão,RPG,Mulher,Principal,Jovem adulto,TRUE
+Erik,Male,DQXI,19,Young adult,1,0,DQXI_Erik,Human,P,MC,Opt,Japão,RPG,Homem,Principal,Jovem adulto,FALSE
+Sylvando,Male,DQXI,Adult,Adult,1,0,DQXI_Sylvando,Human,P,MC,Opt,Japão,RPG,Homem,Principal,Adulto,FALSE
+Veronica,Female,DQXI,16,Teenager,1,0,DQXI_Veronica,Human,P,MC,Opt,Japão,RPG,Mulher,Principal,Adolescente,FALSE
+King Carnelian,Male,DQXI,Elderly,Elderly,0,0,DQXI_King,Human,B,SC,No,Japão,RPG,Homem,Secundário,Idoso,FALSE
+Jasper,Male,DQXI,36,Adult,0,0,DQXI_Jasper,Human,B,SC,No,Japão,RPG,Homem,Secundário,Adulto,FALSE
+Hendrik,Male,DQXI,36,Adult,1,0,DQXI_Hendrik,Human,B,MC,Opt,Japão,RPG,Homem,Principal,Adulto,FALSE
+Mordegon,Male,DQXI,Unknown,Unknown,0,0,DQXI_Mordegon,Humanoid,A,MA,No,Japão,RPG,Homem,Vilão,Desconhecida,FALSE
+Calasmos,Male,DQXI,Unknown,Unknown,0,0,DQXI_Calasmos,Creature,A,MA,No,Japão,RPG,Homem,Vilão,Desconhecida,FALSE
+Serenica,Female,DQXI,Unknown,Unknown,0,0,DQXI_Serenica,Human,P,SC,No,Japão,RPG,Mulher,Secundário,Desconhecida,FALSE
+Kiryu,Male,YK0,20,Young adult,1,0,YK0_Kiryu,Human,P,PA,No,Japão,Ação/aventura,Homem,Protagonista,Jovem adulto,FALSE
+Nishikiyama,Male,YK0,20,Young adult,0,0,YK0_Nishikiyama,Human,P,MC,No,Japão,Ação/aventura,Homem,Principal,Jovem adulto,FALSE
+Daisaku Kuze,Male,YK0,50,Middle-aged,0,0,YK0_Daisaku,Human,A,MC,No,Japão,Ação/aventura,Homem,Principal,Meia-idade,FALSE
+Keiji Shibusawa,Male,YK0,Middle-aged,Middle-aged,0,0,YK0_Keiji,Human,A,MA,No,Japão,Ação/aventura,Homem,Vilão,Meia-idade,FALSE
+Hiroki Awano,Male,YK0,Middle-aged,Middle-aged,0,0,YK0_Hiroki,Human,A,MC,No,Japão,Ação/aventura,Homem,Principal,Meia-idade,FALSE
+Soehi Dojima,Male,YK0,Middle-aged,Middle-aged,0,0,YK0_Soehi,Human,A,MC,No,Japão,Ação/aventura,Homem,Principal,Meia-idade,FALSE
+Tachibana,Male,YK0,25,Adult,0,0,YK0_Tachibana,Human,P,DA,No,Japão,Ação/aventura,Homem,Deuteragonista,Adulto,FALSE
+Goro Majima,Male,YK0,24,Young adult,1,0,YK0_Goro,Human,P,PA,No,Japão,Ação/aventura,Homem,Protagonista,Jovem adulto,FALSE
+Shimano,Male,YK0,40,Middle-aged,0,0,YK0_Shimano,Human,A,MC,No,Japão,Ação/aventura,Homem,Principal,Meia-idade,FALSE
+Sagawa,Male,YK0,50,Middle-aged,0,0,YK0_Sagawa,Human,A,MC,No,Japão,Ação/aventura,Homem,Principal,Meia-idade,FALSE
+Makoto,Female,YK0,20,Young adult,0,2,YK0_Makoto,Human,P,DA,No,Japão,Ação/aventura,Mulher,Deuteragonista,Jovem adulto,TRUE
+Wen Hai Lee,Male,YK0,Adult,Adult,0,0,YK0_Wen,Human,P,SC,No,Japão,Ação/aventura,Homem,Secundário,Adulto,FALSE
+Homare Nishitane,Male,YK0,20,Young adult,0,0,YK0_Homare,Human,A,SC,No,Japão,Ação/aventura,Homem,Secundário,Jovem adulto,FALSE
+Oda,Male,YK0,Adult,Adult,0,0,YK0_Oda,Human,A,SC,No,Japão,Ação/aventura,Homem,Secundário,Adulto,FALSE
+Reina,Female,YK0,Adult,Adult,0,0,YK0_Reina,Human,P,SC,No,Japão,Ação/aventura,Mulher,Secundário,Adulto,FALSE
+Sera,Male,YK0,39,Adult,0,0,YK0_Sera,Human,P,SC,No,Japão,Ação/aventura,Homem,Secundário,Adulto,FALSE
+Lao Gui,Male,YK0,Middle-aged,Middle-aged,0,0,YK0_Lao,Human,A,SC,No,Japão,Ação/aventura,Homem,Secundário,Meia-idade,FALSE
+User,Non-binary,TINGWD,Unknown,Unknown,1,0,TINGWD_User,Human,P,PA,No,Europa,Outros,Não-binário,Protagonista,Desconhecida,FALSE
+Game,Male,TINGWD,Unknown,Unknown,0,0,TINGWD_Game,Robot,P,DA,No,Europa,Outros,Homem,Deuteragonista,Desconhecida,FALSE
+GiGi,Female,TINGWD,Unknown,Unknown,0,1,TINGWD_GiGi,Robot,P,MC,Yes,Europa,Outros,Mulher,Principal,Desconhecida,TRUE
+Glitch,Male,TINGWD,Unknown,Unknown,0,0,TINGWD_Glitch,Robot,A,MA,No,Europa,Outros,Homem,Vilão,Desconhecida,FALSE
+Creator,Male,TINGWD,Adult,Adult,0,0,TINGWD_Creator,Human,A,SC,No,Europa,Outros,Homem,Secundário,Adulto,FALSE
+Godwoken,Custom,DOS2,Adult,Adult,1,0,DOS2_Godwoken,Human,P,PA,No,Europa,RPG,Customizável,Protagonista,Adulto,FALSE
+Alexandar,Male,DOS2,Adult,Adult,0,0,DOS2_Alexandar,Human,A,SC,No,Europa,RPG,Homem,Secundário,Adulto,FALSE
+Dallis,Female,DOS2,Adult,Adult,0,0,DOS2_Dallis,Human,A,MC,No,Europa,RPG,Mulher,Principal,Adulto,FALSE
+Lucian,Male,DOS2,Adult,Adult,0,0,DOS2_Lucian,Human,A,SC,No,Europa,RPG,Homem,Secundário,Adulto,FALSE
+Braccus Rex,Male,DOS2,Adult,Adult,0,0,DOS2_Braccus,Human,A,SC,No,Europa,RPG,Homem,Secundário,Adulto,FALSE
+Beast,Male,DOS2,Adult,Adult,1,0,DOS2_Beast,Human,P,MC,Opt,Europa,RPG,Homem,Principal,Adulto,FALSE
+Sebille,Female,DOS2,Adult,Adult,1,0,DOS2_Sebille,Human,P,MC,Opt,Europa,RPG,Mulher,Principal,Adulto,FALSE
+Ifan Ben-Mezd,Male,DOS2,Adult,Adult,1,0,DOS2_Ifan,Human,P,MC,Opt,Europa,RPG,Homem,Principal,Adulto,FALSE
+Red Prince,Male,DOS2,Adult,Adult,1,0,DOS2_Red,Humanoid,P,MC,Opt,Europa,RPG,Homem,Principal,Adulto,FALSE
+Fane,Male,DOS2,Adult,Adult,1,0,DOS2_Fane,Humanoid,P,MC,Opt,Europa,RPG,Homem,Principal,Adulto,FALSE
+Lohse,Female,DOS2,Adult,Adult,1,0,DOS2_Lohse,Human,P,MC,Opt,Europa,RPG,Mulher,Principal,Adulto,FALSE
+Sekiro Wolf,Male,SSDT,Adult,Adult,1,0,SSDT_Sekiro,Human,P,PA,No,Japão,Ação/aventura,Homem,Protagonista,Adulto,FALSE
+Kuro Divine Lord,Male,SSDT,Child,Child,0,1,SSDT_Kuro,Human,P,DA,No,Japão,Ação/aventura,Homem,Deuteragonista,Criança,TRUE
+Commander,Male,SSDT,Adult,Adult,0,0,SSDT_Commander,Human,A,SC,No,Japão,Ação/aventura,Homem,Secundário,Adulto,FALSE
+Isshin,Male,SSDT,Elderly,Elderly,0,0,SSDT_Isshin,Human,A,MC,No,Japão,Ação/aventura,Homem,Principal,Idoso,FALSE
+Genichiro,Male,SSDT,Adult,Adult,0,0,SSDT_Genichiro,Human,A,MA,No,Japão,Ação/aventura,Homem,Vilão,Adulto,FALSE
+Emma,Female,SSDT,Adult,Adult,0,0,SSDT_Emma,Human,B,SC,No,Japão,Ação/aventura,Mulher,Secundário,Adulto,FALSE
+Owl,Male,SSDT,Elderly,Elderly,0,0,SSDT_Owl,Human,B,SC,No,Japão,Ação/aventura,Homem,Secundário,Idoso,FALSE
+Sculptor,Male,SSDT,Elderly,Elderly,0,0,SSDT_Sculptor,Human,B,SC,No,Japão,Ação/aventura,Homem,Secundário,Idoso,FALSE
+Ori,Non-binary,OABF,Unknown,Unknown,1,0,OABF_Ori,Creature,P,PA,No,Europa,Ação/aventura,Não-binário,Protagonista,Desconhecida,FALSE
+Kuro,Female,OABF,Unknown,Unknown,0,0,OABF_Kuro,Animal,A,MA,No,Europa,Ação/aventura,Mulher,Vilão,Desconhecida,FALSE
+Naru,Female,OABF,Unknown,Unknown,0,0,OABF_Naru,Creature,P,MC,No,Europa,Ação/aventura,Mulher,Principal,Desconhecida,FALSE
+Gumo,Male,OABF,Unknown,Unknown,0,0,OABF_Gumo,Creature,B,SC,No,Europa,Ação/aventura,Homem,Secundário,Desconhecida,FALSE
+Sein,Non-binary,OABF,Unknown,Unknown,0,0,OABF_Sein,Animated Object,P,SK,No,Europa,Ação/aventura,Não-binário,Sidekick,Desconhecida,FALSE
+Nero,Male,DMC5,23,Young adult,1,0,DMC5_Nero,Human,P,PA,No,Japão,Ação/aventura,Homem,Protagonista,Jovem adulto,FALSE
+Dante,Male,DMC5,Middle-aged,Middle-aged,1,0,DMC5_Dante,Human,P,DA,No,Japão,Ação/aventura,Homem,Deuteragonista,Meia-idade,FALSE
+Nico,Female,DMC5,Adult,Adult,0,0,DMC5_Nico,Human,P,SK,No,Japão,Ação/aventura,Mulher,Sidekick,Adulto,FALSE
+V,Male,DMC5,Adult,Adult,1,0,DMC5_V,Human,B,PA,No,Japão,Ação/aventura,Homem,Protagonista,Adulto,FALSE
+Urizen,Male,DMC5,Unknown,Unknown,0,0,DMC5_Urizen,Creature,A,MA,No,Japão,Ação/aventura,Homem,Vilão,Desconhecida,FALSE
+Lady,Female,DMC5,Adult,Adult,0,0,DMC5_Lady,Human,P,SC,No,Japão,Ação/aventura,Mulher,Secundário,Adulto,FALSE
+Trish,Female,DMC5,Unknown,Unknown,0,0,DMC5_Trish,Human,P,SC,No,Japão,Ação/aventura,Mulher,Secundário,Desconhecida,FALSE
+Vergil,Male,DMC5,Middle-aged,Middle-aged,0,0,DMC5_Vergil,Human,A,MC,No,Japão,Ação/aventura,Homem,Principal,Meia-idade,FALSE
+Byleth,Custom,FE3H,26,Adult,1,0,FE3H_Byleth,Human,P,PA,No,Japão,RPG,Customizável,Protagonista,Adulto,FALSE
+Sothis,Female,FE3H,Unknown,Unknown,0,0,FE3H_Sothis,Human,P,SK,No,Japão,RPG,Mulher,Sidekick,Desconhecida,FALSE
+Edelgard,Female,FE3H,23,Young adult,1,0,FE3H_Edelgard,Human,B,MC,Opt,Japão,RPG,Mulher,Principal,Jovem adulto,FALSE
+Dimitri Prince,Male,FE3H,23,Young adult,1,0,FE3H_Dimitri,Human,B,MC,No,Japão,RPG,Homem,Principal,Jovem adulto,FALSE
+Claude,Male,FE3H,23,Young adult,1,0,FE3H_Claude,Human,B,MC,No,Japão,RPG,Homem,Principal,Jovem adulto,FALSE
+Jeralt,Male,FE3H,Elderly,Elderly,0,0,FE3H_Jeralt,Human,B,MC,No,Japão,RPG,Homem,Principal,Idoso,FALSE
+Rhea,Female,FE3H,Unknown,Unknown,0,0,FE3H_Rhea,Human,B,MC,Opt,Japão,RPG,Mulher,Principal,Desconhecida,FALSE
+Flame Emperor,Male,FE3H,Unknown,Unknown,0,0,FE3H_Flame,Human,B,SC,No,Japão,RPG,Homem,Secundário,Desconhecida,FALSE
+Nemesis,Male,FE3H,Unknown,Unknown,0,0,FE3H_Nemesis,Human,B,SC,No,Japão,RPG,Homem,Secundário,Desconhecida,FALSE
+Aelfric,Female,FE3H,38,Adult,0,0,FE3H_Aelfric,Human,B,SC,No,Japão,RPG,Mulher,Secundário,Adulto,FALSE
+Thales,Male,FE3H,Unknown,Unknown,0,0,FE3H_Thales,Human,A,MA,No,Japão,RPG,Homem,Vilão,Desconhecida,FALSE
+Edith,Female,WROEF,17,Teenager,1,0,WROEF_Edith,Human,P,PA,No,América do Norte,Outros,Mulher,Protagonista,Adolescente,FALSE
+Edie,Female,WROEF,93,Elderly,0,0,WROEF_Edie,Human,P,MC,No,América do Norte,Outros,Mulher,Principal,Idoso,FALSE
+Dawn,Female,WROEF,48,Middle-aged,0,0,WROEF_Dawn,Human,P,MC,No,América do Norte,Outros,Mulher,Principal,Meia-idade,FALSE
+Sven,Male,WROEF,49,Middle-aged,0,0,WROEF_Sven,Human,P,MC,No,América do Norte,Outros,Homem,Principal,Meia-idade,FALSE
+Molly,Female,WROEF,10,Child,0,0,WROEF_Molly,Human,P,MC,No,América do Norte,Outros,Mulher,Principal,Criança,FALSE
+Barbara,Female,WROEF,16,Teenager,0,0,WROEF_Barbara,Human,P,MC,No,América do Norte,Outros,Mulher,Principal,Adolescente,FALSE
+Sanjay,Male,WROEF,36,Adult,0,0,WROEF_Sanjay,Human,P,SC,No,América do Norte,Outros,Homem,Secundário,Adulto,FALSE
+Lewis,Male,WROEF,22,Young adult,0,0,WROEF_Lewis,Human,P,MC,No,América do Norte,Outros,Homem,Principal,Jovem adulto,FALSE
+Milton,Male,WROEF,11,Child,0,0,WROEF_Milton,Human,P,MC,No,América do Norte,Outros,Homem,Principal,Criança,FALSE
+Christopher,Male,WROEF,Child,Child,0,0,WROEF_Christopher,Human,P,SC,No,América do Norte,Outros,Homem,Secundário,Criança,FALSE
+Sam,Male,WROEF,33,Adult,0,0,WROEF_Sam,Human,P,MC,No,América do Norte,Outros,Homem,Principal,Adulto,FALSE
+Gus,Male,WROEF,13,Child,0,0,WROEF_Gus,Human,P,MC,No,América do Norte,Outros,Homem,Principal,Criança,FALSE
+Gregory,Male,WROEF,22,Young adult,0,0,WROEF_Gregory,Human,P,MC,No,América do Norte,Outros,Homem,Principal,Jovem adulto,FALSE
+Kay,Female,WROEF,Middle-aged,Middle-aged,0,0,WROEF_Kay,Human,P,SC,No,América do Norte,Outros,Mulher,Secundário,Meia-idade,FALSE
+Walter,Male,WROEF,53,Middle-aged,0,0,WROEF_Walter,Human,P,MC,No,América do Norte,Outros,Homem,Principal,Meia-idade,FALSE
+Calvin,Male,WROEF,11,Child,0,0,WROEF_Calvin,Human,P,MC,No,América do Norte,Outros,Homem,Principal,Criança,FALSE
+Odin,Male,WROEF,Unknown,Unknown,0,0,WROEF_Odin,Human,P,SC,No,América do Norte,Outros,Homem,Secundário,Desconhecida,FALSE
+Madeline,Female,CLS,21,Young adult,1,0,CLS_Madeline,Human,P,PA,No,América do Norte,Ação/aventura,Mulher,Protagonista,Jovem adulto,FALSE
+Celia,Female,CLS,Elderly,Elderly,0,0,CLS_Celia,Human,B,MC,No,América do Norte,Ação/aventura,Mulher,Principal,Idoso,FALSE
+Theo,Male,CLS,Adult,Adult,0,0,CLS_Theo,Human,P,MC,No,América do Norte,Ação/aventura,Homem,Principal,Adulto,FALSE
+Badeline,Female,CLS,21,Young adult,1,0,CLS_Badeline,Human,B,MA,No,América do Norte,Ação/aventura,Mulher,Vilão,Jovem adulto,FALSE
+Mr.Oshiro,Male,CLS,Elderly,Elderly,0,0,CLS_Mr.Oshiro,Creature,B,SC,No,América do Norte,Ação/aventura,Homem,Secundário,Idoso,FALSE
+Bird,Non-binary,CLS,Unknown,Unknown,0,0,CLS_Bird,Animal,P,SK,No,América do Norte,Ação/aventura,Não-binário,Sidekick,Desconhecida,FALSE
+Prisoner,Non-binary,DC,Unknown,Unknown,1,0,DC_Prisoner,Creature,P,PA,No,Europa,Ação/aventura,Não-binário,Protagonista,Desconhecida,FALSE
+Collector,Male,DC,Unknown,Unknown,0,0,DC_Collector,Humanoid,P,MC,No,Europa,Ação/aventura,Homem,Principal,Desconhecida,FALSE
+King,Male,DC,Unknown,Unknown,0,0,DC_King,Human,A,MA,No,Europa,Ação/aventura,Homem,Vilão,Desconhecida,FALSE
+Tutorial Knight,Female,DC,Unknown,Unknown,0,0,DC_Tutorial,Human,P,SC,No,Europa,Ação/aventura,Mulher,Secundário,Desconhecida,FALSE
+Gollum,Male,DC,Unknown,Unknown,0,0,DC_Gollum,Humanoid,P,SC,No,Europa,Ação/aventura,Homem,Secundário,Desconhecida,FALSE
+Knight,Non-binary,HLKN,Unknown,Unknown,1,0,HLKN_Knight,Humanoid,P,PA,No,Outros,Ação/aventura,Não-binário,Protagonista,Desconhecida,FALSE
+Pale King,Male,HLKN,Unknown,Unknown,0,0,HLKN_Pale,Humanoid,A,MC,No,Outros,Ação/aventura,Homem,Principal,Desconhecida,FALSE
+Hornet,Female,HLKN,Unknown,Unknown,0,0,HLKN_Hornet,Humanoid,B,MC,No,Outros,Ação/aventura,Mulher,Principal,Desconhecida,FALSE
+Radiance,Female,HLKN,Unknown,Unknown,0,0,HLKN_Radiance,Creature,A,MA,No,Outros,Ação/aventura,Mulher,Vilão,Desconhecida,FALSE
+Hollow Knight,Non-binary,HLKN,Unknown,Unknown,0,0,HLKN_Hollow,Humanoid,A,MC,No,Outros,Ação/aventura,Não-binário,Principal,Desconhecida,FALSE
+Mr.Mushroom,Male,HLKN,Unknown,Unknown,0,0,HLKN_Mr.Mushroom,Animated Plant,P,SC,No,Outros,Ação/aventura,Homem,Secundário,Desconhecida,FALSE
+Lurien,Male,HLKN,Unknown,Unknown,0,0,HLKN_Lurien,Creature,P,SC,No,Outros,Ação/aventura,Homem,Secundário,Desconhecida,FALSE
+Monomon,Female,HLKN,Unknown,Unknown,0,0,HLKN_Monomon,Creature,P,SC,No,Outros,Ação/aventura,Mulher,Secundário,Desconhecida,FALSE
+Herrah,Female,HLKN,Unknown,Unknown,0,0,HLKN_Herrah,Humanoid,P,SC,No,Outros,Ação/aventura,Mulher,Secundário,Desconhecida,FALSE
+Quirrel,Male,HLKN,Unknown,Unknown,0,0,HLKN_Quirrel,Humanoid,P,MC,No,Outros,Ação/aventura,Homem,Principal,Desconhecida,FALSE
+Cloth,Female,HLKN,Unknown,Unknown,0,0,HLKN_Cloth,Humanoid,P,SC,No,Outros,Ação/aventura,Mulher,Secundário,Desconhecida,FALSE
+Cornifer,Male,HLKN,Unknown,Unknown,0,0,HLKN_Cornifer,Humanoid,P,SC,No,Outros,Ação/aventura,Homem,Secundário,Desconhecida,FALSE
+Tiso,Male,HLKN,Unknown,Unknown,0,0,HLKN_Tiso,Humanoid,P,SC,No,Outros,Ação/aventura,Homem,Secundário,Desconhecida,FALSE
+Zote,Male,HLKN,Unknown,Unknown,0,0,HLKN_Zote,Humanoid,P,SC,No,Outros,Ação/aventura,Homem,Secundário,Desconhecida,FALSE
+White Lady,Female,HLKN,Unknown,Unknown,0,0,HLKN_White,Creature,P,SC,No,Outros,Ação/aventura,Mulher,Secundário,Desconhecida,FALSE
+Elderburg,Male,HLKN,Unknown,Unknown,0,0,HLKN_Elderburg,Humanoid,P,SC,No,Outros,Ação/aventura,Homem,Secundário,Desconhecida,FALSE
+Mae Borowski,Female,NITW,20,Young adult,1,0,NITW_Mae,Humanoid-Animal,P,PA,No,Europa,Outros,Mulher,Protagonista,Jovem adulto,FALSE
+Bea Santello,Female,NITW,20,Young adult,0,0,NITW_Bea,Humanoid-Animal,P,MC,No,Europa,Outros,Mulher,Principal,Jovem adulto,FALSE
+Gregg Lee,Male,NITW,21,Young adult,0,0,NITW_Gregg,Humanoid-Animal,P,MC,No,Europa,Outros,Homem,Principal,Jovem adulto,FALSE
+Angus Delaney,Male,NITW,21,Young adult,0,0,NITW_Angus,Humanoid-Animal,P,MC,No,Europa,Outros,Homem,Principal,Jovem adulto,FALSE
+Casey Hartley,Female,NITW,21,Young adult,0,0,NITW_Casey,Humanoid-Animal,P,SC,No,Europa,Outros,Mulher,Secundário,Jovem adulto,FALSE
+Black Goat,Non-binary,NITW,Unknown,Unknown,0,0,NITW_Black,Humanoid-Animal,A,SC,No,Europa,Outros,Não-binário,Secundário,Desconhecida,FALSE
+Germ,Male,NITW,18,Young adult,0,0,NITW_Germ,Humanoid-Animal,P,SC,No,Europa,Outros,Homem,Secundário,Jovem adulto,FALSE
+Aunt Molly,Female,NITW,Middle-aged,Middle-aged,0,0,NITW_Aunt,Humanoid-Animal,P,SC,No,Europa,Outros,Mulher,Secundário,Meia-idade,FALSE
+Cult,Non-binary,NITW,Unknown,Unknown,0,0,NITW_Cult,Unknown,A,MA,No,Europa,Outros,Não-binário,Vilão,Desconhecida,FALSE
+Bayonetta,Female,BY2,Unknown,Unknown,1,2,BY2_Bayonetta,Human,P,PA,No,Japão,Ação/aventura,Mulher,Protagonista,Desconhecida,TRUE
+Enzo,Male,BY2,Unknown,Unknown,0,0,BY2_Enzo,Human,P,MC,No,Japão,Ação/aventura,Homem,Principal,Desconhecida,FALSE
+Jeanne,Female,BY2,Unknown,Unknown,0,2,BY2_Jeanne,Human,P,MC,No,Japão,Ação/aventura,Mulher,Principal,Desconhecida,TRUE
+Inferno,Male,BY2,Unknown,Unknown,0,0,BY2_Inferno,Human,A,MC,No,Japão,Ação/aventura,Homem,Principal,Desconhecida,FALSE
+Lumen Sage,Male,BY2,Unknown,Unknown,0,0,BY2_Lumen,Human,A,MC,No,Japão,Ação/aventura,Homem,Principal,Desconhecida,FALSE
+Balder,Male,BY2,Unknown,Unknown,0,0,BY2_Balder,Human,A,MC,No,Japão,Ação/aventura,Homem,Principal,Desconhecida,FALSE
+Luka,Male,BY2,Unknown,Unknown,0,0,BY2_Luka,Human,P,SC,No,Japão,Ação/aventura,Homem,Secundário,Desconhecida,FALSE
+Loki,Male,BY2,Unknown,Unknown,0,0,BY2_Loki,Human,P,MC,No,Japão,Ação/aventura,Homem,Principal,Desconhecida,FALSE
+Rodin,Male,BY2,Unknown,Unknown,0,0,BY2_Rodin,Humanoid,A,MC,No,Japão,Ação/aventura,Homem,Principal,Desconhecida,FALSE
+Rosa,Female,BY2,Unknown,Unknown,0,0,BY2_Rosa,Human,P,SC,No,Japão,Ação/aventura,Mulher,Secundário,Desconhecida,FALSE
+Loptr,Male,BY2,Unknown,Unknown,0,0,BY2_Loptr,Human,A,MA,No,Japão,Ação/aventura,Homem,Vilão,Desconhecida,FALSE
+Vella Tartine,Female,BRA,Teenager,Teenager,1,0,BRA_Vella,Human,P,PA,No,América do Norte,Outros,Mulher,Protagonista,Adolescente,FALSE
+Levina,Female,BRA,Elderly,Elderly,0,0,BRA_Levina,Human,P,SC,No,América do Norte,Outros,Mulher,Secundário,Idoso,FALSE
+Jessie,Female,BRA,Unknown,Unknown,0,0,BRA_Jessie,Animal,P,SC,No,América do Norte,Outros,Mulher,Secundário,Desconhecida,FALSE
+Ch't,Male,BRA,Teenager,Teenager,0,0,BRA_Ch't,Human,P,SC,No,América do Norte,Outros,Homem,Secundário,Adolescente,FALSE
+Maggie,Female,BRA,Teenager,Teenager,0,0,BRA_Maggie,Human,P,SC,No,América do Norte,Outros,Mulher,Secundário,Adolescente,FALSE
+Gus,Male,BRA,Adult,Adult,0,0,BRA_Gus,Human,P,SC,No,América do Norte,Outros,Homem,Secundário,Adulto,FALSE
+Brommel,Male,BRA,Elderly,Elderly,0,0,BRA_Brommel,Human,P,SC,No,América do Norte,Outros,Homem,Secundário,Idoso,FALSE
+Morelia,Female,BRA,Adult,Adult,0,0,BRA_Morelia,Human,P,SC,No,América do Norte,Outros,Mulher,Secundário,Adulto,FALSE
+Husker,Male,BRA,Adult,Adult,0,0,BRA_Husker,Human,P,SC,No,América do Norte,Outros,Homem,Secundário,Adulto,FALSE
+Alex,Male,BRA,Adult,Adult,0,0,BRA_Alex,Human,P,SC,No,América do Norte,Outros,Homem,Secundário,Adulto,FALSE
+Shay,Male,BRA,Teenager,Teenager,1,0,BRA_Shay,Human,P,PA,No,América do Norte,Outros,Homem,Protagonista,Adolescente,FALSE
+Hope,Female,BRA,Adult,Adult,0,0,BRA_Hope,Human,P,MC,No,América do Norte,Outros,Mulher,Principal,Adulto,FALSE
+Marek,Male,BRA,Unknown,Unknown,0,0,BRA_Marek,Humanoid,A,MA,No,América do Norte,Outros,Homem,Vilão,Desconhecida,FALSE
+Grabbin Gary,Male,BRA,Unknown,Unknown,0,0,BRA_Grabbin,Robot,P,SC,No,América do Norte,Outros,Homem,Secundário,Desconhecida,FALSE
+Ray Volta,Male,BRA,Adult,Adult,0,0,BRA_Ray,Human,P,MC,No,América do Norte,Outros,Homem,Principal,Adulto,FALSE
+Rocky,Female,BRA,Child,Child,0,0,BRA_Rocky,Human,P,SC,No,América do Norte,Outros,Mulher,Secundário,Criança,FALSE
+Venom Snake,Male,MGSV,Adult,Adult,1,0,MGSV_Venom,Human,P,PA,No,Japão,Ação/aventura,Homem,Protagonista,Adulto,FALSE
+Quiet,Female,MGSV,Adult,Adult,0,0,MGSV_Quiet,Human,P,MC,No,Japão,Ação/aventura,Mulher,Principal,Adulto,FALSE
+Revolver Ocelot,Male,MGSV,Adult,Adult,0,0,MGSV_Revolver,Human,P,MC,No,Japão,Ação/aventura,Homem,Principal,Adulto,FALSE
+Kazuhira Miller,Male,MGSV,Adult,Adult,0,0,MGSV_Kazuhira,Human,P,MC,No,Japão,Ação/aventura,Homem,Principal,Adulto,FALSE
+Dr.Huey Emmerich,Male,MGSV,Adult,Adult,0,0,MGSV_Dr.Huey,Human,P,MC,No,Japão,Ação/aventura,Homem,Principal,Adulto,FALSE
+Code Talker,Male,MGSV,Elderly,Elderly,0,0,MGSV_Code,Human,P,MC,No,Japão,Ação/aventura,Homem,Principal,Idoso,FALSE
+Eli,Male,MGSV,Child,Child,0,0,MGSV_Eli,Human,P,SC,No,Japão,Ação/aventura,Homem,Secundário,Criança,FALSE
+Zero,Male,MGSV,Elderly,Elderly,0,0,MGSV_Zero,Human,P,SC,No,Japão,Ação/aventura,Homem,Secundário,Idoso,FALSE
+Skull Face,Male,MGSV,Middle-aged,Middle-aged,0,0,MGSV_Skull,Human,A,MA,No,Japão,Ação/aventura,Homem,Vilão,Meia-idade,FALSE
+Sahelanthropus,Non-binary,MGSV,Unknown,Unknown,0,0,MGSV_Sahelanthropus,Robot,P,SC,No,Japão,Ação/aventura,Não-binário,Secundário,Desconhecida,FALSE
+Swapper,Female,TSWP,Unknown,Unknown,1,0,TSWP_Swapper,Human,P,PA,No,Europa,Ação/aventura,Mulher,Protagonista,Desconhecida,FALSE
+Head Watcher,Non-binary,TSWP,Unknown,Unknown,0,0,TSWP_Head,Unknown,A,MA,No,Europa,Ação/aventura,Não-binário,Vilão,Desconhecida,FALSE
+Dennet,Female,TSWP,Unknown,Unknown,0,0,TSWP_Dennet,Human,P,MC,No,Europa,Ação/aventura,Mulher,Principal,Desconhecida,FALSE
+Chalmers,Female,TSWP,Unknown,Unknown,0,0,TSWP_Chalmers,Human,P,MC,No,Europa,Ação/aventura,Mulher,Principal,Desconhecida,FALSE
+Marcus,Male,TSWP,Unknown,Unknown,0,0,TSWP_Marcus,Human,P,SC,No,Europa,Ação/aventura,Homem,Secundário,Desconhecida,FALSE
+Captain,Male,TSWP,Unknown,Unknown,0,0,TSWP_Captain,Human,A,SC,No,Europa,Ação/aventura,Homem,Secundário,Desconhecida,FALSE
+Otus,Male,OWB,13,Child,1,0,OWB_Otus,Humanoid,P,PA,No,Europa,Ação/aventura,Homem,Protagonista,Criança,FALSE
+Asio,Male,OWB,Elderly,Elderly,0,0,OWB_Asio,Humanoid,P,MC,No,Europa,Ação/aventura,Homem,Principal,Idoso,FALSE
+Geddy,Male,OWB,Young adult,Young adult,0,0,OWB_Geddy,Human,P,SK,No,Europa,Ação/aventura,Homem,Sidekick,Jovem adulto,FALSE
+Alphonse,Male,OWB,Adult,Adult,0,0,OWB_Alphonse,Android-Robot,P,MC,No,Europa,Ação/aventura,Homem,Principal,Adulto,FALSE
+Twig,Male,OWB,Unknown,Unknown,0,0,OWB_Twig,Humanoid,P,MC,No,Europa,Ação/aventura,Homem,Principal,Desconhecida,FALSE
+Dirk,Male,OWB,Unknown,Unknown,0,0,OWB_Dirk,Android-Robot,A,MC,No,Europa,Ação/aventura,Homem,Principal,Desconhecida,FALSE
+Molstrom,Male,OWB,Unknown,Unknown,0,0,OWB_Molstrom,Android-Robot,A,MA,No,Europa,Ação/aventura,Homem,Vilão,Desconhecida,FALSE
+Solus,Male,OWB,Unknown,Unknown,0,0,OWB_Solus,Humanoid-Animal,A,MC,No,Europa,Ação/aventura,Homem,Principal,Desconhecida,FALSE
+Bearer of the Course,Custom,DS2,Unknown,Unknown,1,0,DS2_Bearer,Human,P,PA,No,Japão,RPG,Customizável,Protagonista,Desconhecida,FALSE
+Emerald Herald,Female,DS2,Unknown,Unknown,0,0,DS2_Emerald,Human,P,SK,No,Japão,RPG,Mulher,Sidekick,Desconhecida,FALSE
+Nashandra,Female,DS2,Unknown,Unknown,0,0,DS2_Nashandra,Humanoid,A,MA,No,Japão,RPG,Mulher,Vilão,Desconhecida,FALSE
+Vendrick,Male,DS2,Unknown,Unknown,0,0,DS2_Vendrick,Humanoid,A,MC,No,Japão,RPG,Homem,Principal,Desconhecida,FALSE
+Aldia,Male,DS2,Unknown,Unknown,0,0,DS2_Aldia,Humanoid,A,SC,No,Japão,RPG,Homem,Secundário,Desconhecida,FALSE
+Isaac,Male,TBOIR,Child,Child,1,0,TBOIR_Isaac,Human,P,PA,No,América do Norte,RPG,Homem,Protagonista,Criança,FALSE
+Mother,Female,TBOIR,Adult,Adult,0,0,TBOIR_Mother,Human,A,MA,No,América do Norte,RPG,Mulher,Vilão,Adulto,FALSE
+Magdalene,Female,TBOIR,Child,Child,1,0,TBOIR_Magdalene,Human,P,MC,No,América do Norte,RPG,Mulher,Principal,Criança,FALSE
+Cain,Male,TBOIR,Child,Child,1,0,TBOIR_Cain,Human,P,MC,No,América do Norte,RPG,Homem,Principal,Criança,FALSE
+Judas,Male,TBOIR,Child,Child,1,0,TBOIR_Judas,Human,P,MC,No,América do Norte,RPG,Homem,Principal,Criança,FALSE
+???,Male,TBOIR,Child,Child,1,0,TBOIR_???,Human,P,MC,No,América do Norte,RPG,Homem,Principal,Criança,FALSE
+Eve,Female,TBOIR,Child,Child,1,0,TBOIR_Eve,Human,P,SC,No,América do Norte,RPG,Mulher,Secundário,Criança,FALSE
+Samson,Male,TBOIR,Child,Child,1,0,TBOIR_Samson,Human,P,SC,No,América do Norte,RPG,Homem,Secundário,Criança,FALSE
+Azazel,Male,TBOIR,Child,Child,1,0,TBOIR_Azazel,Human,P,SC,No,América do Norte,RPG,Homem,Secundário,Criança,FALSE
+Lazarus,Male,TBOIR,Child,Child,1,0,TBOIR_Lazarus,Human,P,SC,No,América do Norte,RPG,Homem,Secundário,Criança,FALSE
+The Lost,Non-binary,TBOIR,Child,Child,1,0,TBOIR_The,Human,P,SC,No,América do Norte,RPG,Não-binário,Secundário,Criança,FALSE
+Aurora,Female,COL,Teenager,Teenager,1,0,COL_Aurora,Human,P,PA,No,América do Norte,Ação/aventura,Mulher,Protagonista,Adolescente,FALSE
+Duke,Male,COL,Middle-aged,Middle-aged,0,0,COL_Duke,Human,P,MC,No,América do Norte,Ação/aventura,Homem,Principal,Meia-idade,FALSE
+Igniculus,Male,COL,Unknown,Unknown,1,0,COL_Igniculus,Creature,P,SK,No,América do Norte,Ação/aventura,Homem,Sidekick,Desconhecida,FALSE
+Lady of the Forest,Female,COL,43,Middle-aged,0,0,COL_Lady,Human,P,MC,No,América do Norte,Ação/aventura,Mulher,Principal,Meia-idade,FALSE
+Rubella,Female,COL,Young adult,Young adult,1,0,COL_Rubella,Human,P,SC,No,América do Norte,Ação/aventura,Mulher,Secundário,Jovem adulto,FALSE
+Finn,Male,COL,13,Child,1,0,COL_Finn,Human,P,SC,No,América do Norte,Ação/aventura,Homem,Secundário,Criança,FALSE
+Norah / Nox,Female,COL,Young adult,Young adult,1,0,COL_Norah,Human,B,MC,No,América do Norte,Ação/aventura,Mulher,Principal,Jovem adulto,FALSE
+Robert,Male,COL,Unknown,Unknown,1,0,COL_Robert,Humanoid-Animal,P,SC,No,América do Norte,Ação/aventura,Homem,Secundário,Desconhecida,FALSE
+Tristis,Male,COL,Adult,Adult,1,0,COL_Tristis,Human,P,SC,No,América do Norte,Ação/aventura,Homem,Secundário,Adulto,FALSE
+Cordelia / Crepusculum,Female,COL,Adult,Adult,0,0,COL_Cordelia,Human,A,SC,No,América do Norte,Ação/aventura,Mulher,Secundário,Adulto,FALSE
+Umbra,Female,COL,Middle-aged,Middle-aged,0,0,COL_Umbra,Human,A,MA,No,América do Norte,Ação/aventura,Mulher,Vilão,Meia-idade,FALSE
+Oengus,Male,COL,Unknown,Unknown,1,0,COL_Oengus,Humanoid,P,SC,No,América do Norte,Ação/aventura,Homem,Secundário,Desconhecida,FALSE
+Genovefa,Female,COL,Teenager,Teenager,1,0,COL_Genovefa,Humanoid,P,SC,No,América do Norte,Ação/aventura,Mulher,Secundário,Adolescente,FALSE
+FLorence Yeoh,Female,FLR,25,Adult,1,0,FLR_FLorence,Human,P,PA,No,América do Norte,Outros,Mulher,Protagonista,Adulto,FALSE
+Krish,Male,FLR,Adult,Adult,0,0,FLR_Krish,Human,P,DA,Yes,América do Norte,Outros,Homem,Deuteragonista,Adulto,FALSE
+Miles Morales,Male,MSMMM,17,Teenager,1,0,MSMMM_Miles,Human,P,PA,No,América do Norte,Ação/aventura,Homem,Protagonista,Adolescente,FALSE
+Simon Krieger,Male,MSMMM,Adult,Adult,0,0,MSMMM_Simon,Human,A,MA,No,América do Norte,Ação/aventura,Homem,Vilão,Adulto,FALSE
+Rio Morales,Female,MSMMM,42,Middle-aged,0,0,MSMMM_Rio,Human,P,MC,No,América do Norte,Ação/aventura,Mulher,Principal,Meia-idade,FALSE
+Rhino,Male,MSMMM,42,Middle-aged,0,0,MSMMM_Rhino,Human,A,SC,No,América do Norte,Ação/aventura,Homem,Secundário,Meia-idade,FALSE
+Parker,Male,MSMMM,Adult,Adult,0,0,MSMMM_Parker,Human,P,SC,No,América do Norte,Ação/aventura,Homem,Secundário,Adulto,FALSE
+Ganke Lee,Male,MSMMM,17,Teenager,0,0,MSMMM_Ganke,Human,P,SK,No,América do Norte,Ação/aventura,Homem,Sidekick,Adolescente,FALSE
+Aaron Davis,Male,MSMMM,41,Middle-aged,0,0,MSMMM_Aaron,Human,B,MC,No,América do Norte,Ação/aventura,Homem,Principal,Meia-idade,FALSE
+Danika Hart,Female,MSMMM,19,Young adult,0,0,MSMMM_Danika,Human,P,MC,No,América do Norte,Ação/aventura,Mulher,Principal,Jovem adulto,FALSE
+Gloria Davila,Female,MSMMM,Adult,Adult,0,0,MSMMM_Gloria,Human,P,SC,No,América do Norte,Ação/aventura,Mulher,Secundário,Adulto,FALSE
+Hailey Cooper,Female,MSMMM,Young adult,Young adult,0,0,MSMMM_Hailey,Human,P,SC,No,América do Norte,Ação/aventura,Mulher,Secundário,Jovem adulto,FALSE
+Rick Mason,Male,MSMMM,Adult,Adult,0,0,MSMMM_Rick,Human,A,SC,No,América do Norte,Ação/aventura,Homem,Secundário,Adulto,FALSE
+Phin Mason,Female,MSMMM,17,Teenager,0,0,MSMMM_Phin,Human,B,MC,No,América do Norte,Ação/aventura,Mulher,Principal,Adolescente,FALSE
+Kena,Female,KBOS,Teenager,Teenager,1,0,KBOS_Kena,Human,P,PA,No,América do Norte,Ação/aventura,Mulher,Protagonista,Adolescente,FALSE
+Rot,Non-binary,KBOS,Unknown,Unknown,0,0,KBOS_Rot,Creature,P,SK,No,América do Norte,Ação/aventura,Não-binário,Sidekick,Desconhecida,FALSE
+Toshi,Male,KBOS,Unknown,Unknown,0,0,KBOS_Toshi,Human,A,MA,No,América do Norte,Ação/aventura,Homem,Vilão,Desconhecida,FALSE
+Zajuro,Male,KBOS,Elderly,Elderly,0,0,KBOS_Zajuro,Human,P,MC,No,América do Norte,Ação/aventura,Homem,Principal,Idoso,FALSE
+Saiya,Female,KBOS,Infant,Infant,0,0,KBOS_Saiya,Human,P,SC,No,América do Norte,Ação/aventura,Mulher,Secundário,Bebê,FALSE
+Beni,Male,KBOS,Infant,Infant,0,0,KBOS_Beni,Human,P,SC,No,América do Norte,Ação/aventura,Homem,Secundário,Bebê,FALSE
+Taro,Male,KBOS,Child,Child,0,0,KBOS_Taro,Human,P,SC,No,América do Norte,Ação/aventura,Homem,Secundário,Criança,FALSE
+Rusu,Male,KBOS,Adult,Adult,0,0,KBOS_Rusu,Human,P,SC,No,América do Norte,Ação/aventura,Homem,Secundário,Adulto,FALSE
+Adira,Female,KBOS,Adult,Adult,0,0,KBOS_Adira,Human,P,SC,No,América do Norte,Ação/aventura,Mulher,Secundário,Adulto,FALSE
+Hana,Female,KBOS,Adult,Adult,0,0,KBOS_Hana,Human,P,SC,No,América do Norte,Ação/aventura,Mulher,Secundário,Adulto,FALSE

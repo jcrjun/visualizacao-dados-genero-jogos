@@ -16,3 +16,4 @@ roteiro*
 
 # deploy shinyapps.io
 rsconnect/
+.Rproj.user
